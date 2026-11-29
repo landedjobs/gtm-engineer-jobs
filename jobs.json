@@ -207,60 +207,31 @@
     ]
   },
   {
-    "dedupeKey": "job:73c902fd-9870-4052-92d5-5eceb2d3195c",
-    "companyId": "company_73dbf2144f935b2d6f59bafdaef84954",
-    "company": "G2",
-    "companyDomain": "g2.com",
-    "role": "Associate GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/5xdy1b7",
-    "location": "Chicago, IL",
+    "dedupeKey": "job:0548e6d7-2a26-4964-9324-3c8f6e0e6d62",
+    "companyId": "company_0cdfbdab16ce119af3c7426556252faf",
+    "company": "LlamaIndex",
+    "companyDomain": "llamaindex.ai",
+    "role": "GTM Engineer",
+    "applyUrl": "https://go.landed.jobs/he8m1eq",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "Chicago, IL"
+      "San Francisco, CA"
     ],
-    "remote": "",
-    "region": "us",
+    "remote": "remote",
+    "region": "remote",
     "family": "software_engineering",
-    "level": "entry",
+    "level": "",
     "skills": [
-      "Salesforce",
-      "Snowflake",
-      "Looker"
+      "go",
+      "LLMs",
+      "AI agents",
+      "HubSpot",
+      "monitoring and alerting"
     ],
-    "posted": "2026-10-28T14:32:21.352Z",
-    "companyTier": "B",
+    "posted": "2026-11-26T00:28:01.335Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$1.1B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:d924d05b-402c-461b-a24e-436b0510e018",
-    "companyId": "company_13cf29d2f94b818512402c72ebc17aa4",
-    "company": "Middesk",
-    "companyDomain": "middesk.com",
-    "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/csotcso",
-    "location": "San Francisco, CA · New York City, NY",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Strong frontend skills",
-      "A/B testing frameworks",
-      "funnel analytics",
-      "SEO",
-      "AI search (AEO)"
-    ],
-    "posted": "2026-10-27T20:06:13.420Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W19",
-      "Series B"
+      "Series A"
     ]
   },
   {
@@ -453,6 +424,32 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:0a84301a-90a9-4321-9be1-3424fc2d5adc",
+    "companyId": "company_b3b79145d3d6b8593479d98eea19949b",
+    "company": "JustPark",
+    "companyDomain": "justpark.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://go.landed.jobs/h1gjr2l",
+    "location": "Dallas, TX",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "agentic workflows",
+      "Salesforce",
+      "LLMs",
+      "prompting",
+      "marketing automation"
+    ],
+    "posted": "2026-11-03T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:5c776b9c-7954-41c0-897c-d601bd511efd",
     "companyId": "company_f2852b13da302443d751f5c6c4a9ca9e",
     "company": "Nash",
@@ -548,6 +545,33 @@
     ]
   },
   {
+    "dedupeKey": "job:73c902fd-9870-4052-92d5-5eceb2d3195c",
+    "companyId": "company_73dbf2144f935b2d6f59bafdaef84954",
+    "company": "G2",
+    "companyDomain": "g2.com",
+    "role": "Associate GTM Engineer",
+    "applyUrl": "https://go.landed.jobs/5xdy1b7",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "Salesforce",
+      "Snowflake",
+      "Looker"
+    ],
+    "posted": "2026-10-28T14:32:21.352Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.1B valuation",
+      "Series D"
+    ]
+  },
+  {
     "dedupeKey": "job:53cbb5e5-9591-4ba4-8a13-77c8e151fbce",
     "companyId": "company_94c1785e68a1c650af79106495b2cf0d",
     "company": "Vmware Workspace One",
@@ -581,6 +605,36 @@
     "posted": "2026-10-28T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d924d05b-402c-461b-a24e-436b0510e018",
+    "companyId": "company_13cf29d2f94b818512402c72ebc17aa4",
+    "company": "Middesk",
+    "companyDomain": "middesk.com",
+    "role": "Growth Engineer",
+    "applyUrl": "https://go.landed.jobs/csotcso",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Strong frontend skills",
+      "A/B testing frameworks",
+      "funnel analytics",
+      "SEO",
+      "AI search (AEO)"
+    ],
+    "posted": "2026-10-27T20:06:13.420Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC W19",
+      "Series B"
+    ]
   },
   {
     "dedupeKey": "job:959cf40a-8e71-4899-b35d-9b2c6f2a012a",
@@ -663,6 +717,39 @@
     "companyBadges": [
       "Series B"
     ]
+  },
+  {
+    "dedupeKey": "job:50df718c-b1b5-4e9e-b238-eee62650cd27",
+    "companyId": "company_639fed44829947b1afad3ff671e216be",
+    "company": "BitSight",
+    "companyDomain": "bitsight.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://go.landed.jobs/tn73n6c",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "SQL",
+      "Python",
+      "JavaScript/TypeScript",
+      "API and webhook",
+      "Salesforce",
+      "Clay",
+      "Workato",
+      "n8n",
+      "Zapier",
+      "Snowflake",
+      "Looker",
+      "LLM-powered or agentic workflows"
+    ],
+    "posted": "2026-10-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:e824b93b-0517-447c-9f04-9546f96609f1",
@@ -1576,29 +1663,6 @@
     ]
   },
   {
-    "dedupeKey": "job:1d6bb5a8-8ac1-44b5-bb57-30ecd50f5fa1",
-    "companyId": "company_6783ba025766dad2e8a770f4f9fa8fa7",
-    "company": "Adyen",
-    "companyDomain": "adyen.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/ukekshd",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [],
-    "posted": "2026-09-08T17:26:51.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$32B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:0b28995e-3858-4580-b6da-6b813e732472",
     "companyId": "company_dce40a21252f1457bbd8496f616220f2",
     "company": "Clay",
@@ -1677,6 +1741,31 @@
     "companyBadges": [
       "$1B valuation",
       "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:9e63279d-401b-42a4-bd1d-540c4708e5df",
+    "companyId": "company_fdefeca6cb1e72025b0f1797e65b6009",
+    "company": "SigNoz",
+    "companyDomain": "signoz.io",
+    "role": "Growth Engineer, Open Source",
+    "applyUrl": "https://go.landed.jobs/drgmhf8",
+    "location": "🌐 Remote (India)",
+    "locations": [
+      "India"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "observability"
+    ],
+    "posted": "2026-11-28T02:02:45.848Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "YC W21",
+      "Seed"
     ]
   },
   {
