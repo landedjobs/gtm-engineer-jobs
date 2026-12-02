@@ -5,7 +5,7 @@
     "company": "Cresta",
     "companyDomain": "cresta.com",
     "role": "AI Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/o9drn1p",
+    "applyUrl": "https://www.landed.jobs/jobs/923f1b38-0cad-4bf0-a3ca-d46c40e0a8e3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A923f1b38-0cad-4bf0-a3ca-d46c40e0a8e3",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -34,7 +34,7 @@
     "company": "Perplexity",
     "companyDomain": "perplexity.ai",
     "role": "Member of Technical Staff (GTM Engineer, Growth)",
-    "applyUrl": "https://go.landed.jobs/81s5dq2",
+    "applyUrl": "https://www.landed.jobs/jobs/926bc6cd-40f6-4b03-9df2-2a6ce18f07ea?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A926bc6cd-40f6-4b03-9df2-2a6ce18f07ea",
     "location": "San Francisco, CA · New York City, NY",
     "locations": [
       "San Francisco, CA",
@@ -66,7 +66,7 @@
     "company": "SPS Commerce",
     "companyDomain": "spscommerce.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/vc28xgx",
+    "applyUrl": "https://www.landed.jobs/jobs/a4709641-7ec7-4af0-83c3-c3e0f6cc9c00?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aa4709641-7ec7-4af0-83c3-c3e0f6cc9c00",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -91,7 +91,7 @@
     "company": "Braintrust",
     "companyDomain": "braintrust.dev",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/qbl4cfl",
+    "applyUrl": "https://www.landed.jobs/jobs/9f073d09-fe48-4a07-a3d7-eafab8de236c?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A9f073d09-fe48-4a07-a3d7-eafab8de236c",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -116,7 +116,7 @@
     "company": "Krea",
     "companyDomain": "krea.ai",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/m8h4c58",
+    "applyUrl": "https://www.landed.jobs/jobs/38fb45a6-b83e-4eb1-9451-1fa2b3a31bfc?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A38fb45a6-b83e-4eb1-9451-1fa2b3a31bfc",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -146,7 +146,7 @@
     "company": "Productboard",
     "companyDomain": "productboard.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/zdx3kc8",
+    "applyUrl": "https://www.landed.jobs/jobs/75cf773e-efe4-47ed-b31d-5771b8c3ac10?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A75cf773e-efe4-47ed-b31d-5771b8c3ac10",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -182,7 +182,7 @@
     "company": "Poka Labs",
     "companyDomain": "pokalabs.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/cvq9q9z",
+    "applyUrl": "https://www.landed.jobs/jobs/da2186f6-6cf2-429c-b033-acc60daf84c5?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ada2186f6-6cf2-429c-b033-acc60daf84c5",
     "location": "🌐 Remote (Canada, US)",
     "locations": [
       "Canada",
@@ -207,12 +207,69 @@
     ]
   },
   {
+    "dedupeKey": "job:301deac9-94cc-499c-9393-3e4511c91fb4",
+    "companyId": "company_a9cfd3dc0d4ce5cf722ed5ed446587d1",
+    "company": "Planhat",
+    "companyDomain": "planhat.com",
+    "role": "GTM Engineer, Field Engineering | Americas",
+    "applyUrl": "https://www.landed.jobs/jobs/301deac9-94cc-499c-9393-3e4511c91fb4?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A301deac9-94cc-499c-9393-3e4511c91fb4",
+    "location": "Boston, MA +5",
+    "locations": [
+      "Boston, MA",
+      "Los Angeles, CA",
+      "New York City, NY",
+      "Toronto, Canada",
+      "Atlanta, GA",
+      "Indianapolis, IN"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Google Cloud",
+      "Salesforce",
+      "HubSpot"
+    ],
+    "posted": "2026-11-30T22:00:12.553Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$490M valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:2b2ba118-b85e-4667-9524-9366d3612843",
+    "companyId": "company_0ee09caf24b64487f05b33c1dcb34ddf",
+    "company": "Trajectory",
+    "companyDomain": "trajectory.ai",
+    "role": "Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/2b2ba118-b85e-4667-9524-9366d3612843?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2b2ba118-b85e-4667-9524-9366d3612843",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "go",
+      "TypeScript",
+      "React"
+    ],
+    "posted": "2026-11-29T01:06:30.115Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Seed"
+    ]
+  },
+  {
     "dedupeKey": "job:0548e6d7-2a26-4964-9324-3c8f6e0e6d62",
     "companyId": "company_0cdfbdab16ce119af3c7426556252faf",
     "company": "LlamaIndex",
     "companyDomain": "llamaindex.ai",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/he8m1eq",
+    "applyUrl": "https://www.landed.jobs/jobs/0548e6d7-2a26-4964-9324-3c8f6e0e6d62?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A0548e6d7-2a26-4964-9324-3c8f6e0e6d62",
     "location": "🌐 Remote (US)",
     "locations": [
       "San Francisco, CA"
@@ -240,7 +297,7 @@
     "company": "Coram AI",
     "companyDomain": "coram.ai",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/a8dr4pn",
+    "applyUrl": "https://www.landed.jobs/jobs/a582a3ae-f30a-41d0-a4b0-7d3ae927bb06?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aa582a3ae-f30a-41d0-a4b0-7d3ae927bb06",
     "location": "Sunnyvale, CA",
     "locations": [
       "Sunnyvale, CA"
@@ -267,7 +324,7 @@
     "company": "Venn",
     "companyDomain": "venn.city",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/oiqj0dh",
+    "applyUrl": "https://www.landed.jobs/jobs/1a6d85f0-f20c-4b5f-895c-41af31dee6b7?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A1a6d85f0-f20c-4b5f-895c-41af31dee6b7",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -291,7 +348,7 @@
     "company": "Pragmatike",
     "companyDomain": "pragmatike.com",
     "role": "GTM Engineer (Pacific Time)",
-    "applyUrl": "https://go.landed.jobs/eydyckw",
+    "applyUrl": "https://www.landed.jobs/jobs/84fea72e-b553-4efc-9e41-e2bfbcd34475?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A84fea72e-b553-4efc-9e41-e2bfbcd34475",
     "location": "🌐 Remote (US, Colombia, Canada +2)",
     "locations": [
       "US",
@@ -324,7 +381,7 @@
     "company": "Automox",
     "companyDomain": "automox.com",
     "role": "Go-To-Market Engineer",
-    "applyUrl": "https://go.landed.jobs/fwee1v8",
+    "applyUrl": "https://www.landed.jobs/jobs/2aa83b46-7976-42e2-81ea-9a4b3fd0783f?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2aa83b46-7976-42e2-81ea-9a4b3fd0783f",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -350,7 +407,7 @@
     "company": "Shade",
     "companyDomain": "shade.inc",
     "role": "Founding GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/3efulw0",
+    "applyUrl": "https://www.landed.jobs/jobs/478b501f-9ac6-441f-bc31-0740e84082e9?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A478b501f-9ac6-441f-bc31-0740e84082e9",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -380,7 +437,7 @@
     "company": "Vendasta",
     "companyDomain": "vendasta.com",
     "role": "GTM Engineer - Boca Raton, FL (In-Office)",
-    "applyUrl": "https://go.landed.jobs/ivy2fmr",
+    "applyUrl": "https://www.landed.jobs/jobs/932f8fad-5868-4889-98ed-5a47f4d8307c?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A932f8fad-5868-4889-98ed-5a47f4d8307c",
     "location": "Boca Raton, FL",
     "locations": [
       "Boca Raton, FL"
@@ -404,7 +461,7 @@
     "company": "Discern",
     "companyDomain": "discern.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/h0i156d",
+    "applyUrl": "https://www.landed.jobs/jobs/34a6e01f-542b-4d3a-83d5-b081ebc4b00e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A34a6e01f-542b-4d3a-83d5-b081ebc4b00e",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -429,7 +486,7 @@
     "company": "JustPark",
     "companyDomain": "justpark.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/h1gjr2l",
+    "applyUrl": "https://www.landed.jobs/jobs/0a84301a-90a9-4321-9be1-3424fc2d5adc?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A0a84301a-90a9-4321-9be1-3424fc2d5adc",
     "location": "Dallas, TX",
     "locations": [
       "Dallas, TX"
@@ -455,7 +512,7 @@
     "company": "Nash",
     "companyDomain": "nash.ai",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/gnxu97c",
+    "applyUrl": "https://www.landed.jobs/jobs/5c776b9c-7954-41c0-897c-d601bd511efd?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A5c776b9c-7954-41c0-897c-d601bd511efd",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -482,7 +539,7 @@
     "company": "Vantage",
     "companyDomain": "vantage.sh",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/q1vvyuw",
+    "applyUrl": "https://www.landed.jobs/jobs/c257adbc-40db-4e58-bf72-ddff4fe3f585?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ac257adbc-40db-4e58-bf72-ddff4fe3f585",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -517,7 +574,7 @@
     "company": "Freed",
     "companyDomain": "getfreed.ai",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/7vh4i3s",
+    "applyUrl": "https://www.landed.jobs/jobs/b4444445-7c1c-4881-a61d-d3234f81ec77?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ab4444445-7c1c-4881-a61d-d3234f81ec77",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -550,7 +607,7 @@
     "company": "G2",
     "companyDomain": "g2.com",
     "role": "Associate GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/5xdy1b7",
+    "applyUrl": "https://www.landed.jobs/jobs/73c902fd-9870-4052-92d5-5eceb2d3195c?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A73c902fd-9870-4052-92d5-5eceb2d3195c",
     "location": "Chicago, IL",
     "locations": [
       "Chicago, IL"
@@ -577,7 +634,7 @@
     "company": "Vmware Workspace One",
     "companyDomain": "omnissa.com",
     "role": "Founding GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/ed1jus8",
+    "applyUrl": "https://www.landed.jobs/jobs/53cbb5e5-9591-4ba4-8a13-77c8e151fbce?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A53cbb5e5-9591-4ba4-8a13-77c8e151fbce",
     "location": "🌐 Remote (US)",
     "locations": [
       "Georgia",
@@ -612,7 +669,7 @@
     "company": "Middesk",
     "companyDomain": "middesk.com",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/csotcso",
+    "applyUrl": "https://www.landed.jobs/jobs/d924d05b-402c-461b-a24e-436b0510e018?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ad924d05b-402c-461b-a24e-436b0510e018",
     "location": "San Francisco, CA · New York City, NY",
     "locations": [
       "San Francisco, CA",
@@ -642,7 +699,7 @@
     "company": "Pogo",
     "companyDomain": "joinpogo.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/t0tiw92",
+    "applyUrl": "https://www.landed.jobs/jobs/959cf40a-8e71-4899-b35d-9b2c6f2a012a?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A959cf40a-8e71-4899-b35d-9b2c6f2a012a",
     "location": "🌐 Remote (US, Canada)",
     "locations": [
       "US",
@@ -665,7 +722,7 @@
     "company": "Notion",
     "companyDomain": "notion.com",
     "role": "Growth Engineer, Startups & SMBs",
-    "applyUrl": "https://go.landed.jobs/m12u4un",
+    "applyUrl": "https://www.landed.jobs/jobs/e976c76b-a4b1-4a6e-a219-ced01f1935bf?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ae976c76b-a4b1-4a6e-a219-ced01f1935bf",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -691,7 +748,7 @@
     "company": "Wordsmith AI",
     "companyDomain": "wordsmith.ai",
     "role": "Senior GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/k52p5p2",
+    "applyUrl": "https://www.landed.jobs/jobs/6056ae6e-d752-44a5-866f-ac7d8dbfc4bc?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A6056ae6e-d752-44a5-866f-ac7d8dbfc4bc",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -724,7 +781,7 @@
     "company": "BitSight",
     "companyDomain": "bitsight.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/tn73n6c",
+    "applyUrl": "https://www.landed.jobs/jobs/50df718c-b1b5-4e9e-b238-eee62650cd27?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A50df718c-b1b5-4e9e-b238-eee62650cd27",
     "location": "Boston, MA",
     "locations": [
       "Boston, MA"
@@ -757,7 +814,7 @@
     "company": "Pump.co",
     "companyDomain": "pump.co",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/cuj1rd3",
+    "applyUrl": "https://www.landed.jobs/jobs/e824b93b-0517-447c-9f04-9546f96609f1?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ae824b93b-0517-447c-9f04-9546f96609f1",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -790,7 +847,7 @@
     "company": "1Password",
     "companyDomain": "1password.com",
     "role": "Staff GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/hvwo6gp",
+    "applyUrl": "https://www.landed.jobs/jobs/578039d8-ddba-417f-b447-fdddadaa298c?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A578039d8-ddba-417f-b447-fdddadaa298c",
     "location": "🌐 Remote (US, Canada)",
     "locations": [
       "US",
@@ -827,7 +884,7 @@
     "company": "Tremendous",
     "companyDomain": "tremendous.com",
     "role": "GTM Engineer, Marketing",
-    "applyUrl": "https://go.landed.jobs/0fy94b6",
+    "applyUrl": "https://www.landed.jobs/jobs/6d9711fe-e4aa-4b29-9c30-e9b462159bcd?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A6d9711fe-e4aa-4b29-9c30-e9b462159bcd",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -859,7 +916,7 @@
     "company": "Virio",
     "companyDomain": "virio.ai",
     "role": "Founding GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/cdr3uyf",
+    "applyUrl": "https://www.landed.jobs/jobs/2ecdd29b-3042-4afa-bf5f-ee356f189be1?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2ecdd29b-3042-4afa-bf5f-ee356f189be1",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -884,7 +941,7 @@
     "company": "OpenGov Inc.",
     "companyDomain": "opengov.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/5esvc4v",
+    "applyUrl": "https://www.landed.jobs/jobs/427374e2-eda5-4d30-ab4e-9ed85b508f71?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A427374e2-eda5-4d30-ab4e-9ed85b508f71",
     "location": "Chicago, IL",
     "locations": [
       "Chicago, IL"
@@ -908,7 +965,7 @@
     "company": "Cresta",
     "companyDomain": "cresta.com",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/4wdy1f3",
+    "applyUrl": "https://www.landed.jobs/jobs/669f3a78-7de2-428d-973e-db99714dab26?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A669f3a78-7de2-428d-973e-db99714dab26",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -937,7 +994,7 @@
     "company": "Forus",
     "companyDomain": "forus.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/10yl2zb",
+    "applyUrl": "https://www.landed.jobs/jobs/cf264640-6e86-471b-b534-775515ed67b0?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Acf264640-6e86-471b-b534-775515ed67b0",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -963,7 +1020,7 @@
     "company": "Rox",
     "companyDomain": "rox.com",
     "role": "Growth Engineer, Recruiting",
-    "applyUrl": "https://go.landed.jobs/xp9vo27",
+    "applyUrl": "https://www.landed.jobs/jobs/c22d7ec5-ed2f-4388-b49c-2cc22003c641?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ac22d7ec5-ed2f-4388-b49c-2cc22003c641",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -989,7 +1046,7 @@
     "company": "Wispr Flow",
     "companyDomain": "wisprflow.ai",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/pe0831z",
+    "applyUrl": "https://www.landed.jobs/jobs/7a447e15-a965-4263-b8c5-ba804db05493?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A7a447e15-a965-4263-b8c5-ba804db05493",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -1016,7 +1073,7 @@
     "company": "DigitalOcean",
     "companyDomain": "digitalocean.com",
     "role": "Senior GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/n198h8g",
+    "applyUrl": "https://www.landed.jobs/jobs/4e197698-4952-427b-a4b6-de4cfa21d306?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A4e197698-4952-427b-a4b6-de4cfa21d306",
     "location": "🌐 Remote (US)",
     "locations": [
       "Seattle, WA"
@@ -1051,7 +1108,7 @@
     "company": "DigitalOcean",
     "companyDomain": "digitalocean.com",
     "role": "Senior GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/j79rxqd",
+    "applyUrl": "https://www.landed.jobs/jobs/ecf9eb58-4968-41f7-b7b9-fd80af8298ae?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aecf9eb58-4968-41f7-b7b9-fd80af8298ae",
     "location": "🌐 Remote (US)",
     "locations": [
       "Denver, CO"
@@ -1078,7 +1135,7 @@
     "company": "DigitalOcean",
     "companyDomain": "digitalocean.com",
     "role": "Senior GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/jyuvqwj",
+    "applyUrl": "https://www.landed.jobs/jobs/03199bce-3cf5-4179-a661-5cbe6ca0bf9e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A03199bce-3cf5-4179-a661-5cbe6ca0bf9e",
     "location": "🌐 Remote (US)",
     "locations": [
       "Boston, MA"
@@ -1113,7 +1170,7 @@
     "company": "DigitalOcean",
     "companyDomain": "digitalocean.com",
     "role": "Senior GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/sccbay8",
+    "applyUrl": "https://www.landed.jobs/jobs/a13734f0-7e0f-4979-91b5-7c3f1859b3a9?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aa13734f0-7e0f-4979-91b5-7c3f1859b3a9",
     "location": "🌐 Remote (US)",
     "locations": [
       "Austin, TX"
@@ -1148,7 +1205,7 @@
     "company": "DigitalOcean",
     "companyDomain": "digitalocean.com",
     "role": "Senior GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/5v864v4",
+    "applyUrl": "https://www.landed.jobs/jobs/ad6759b4-6cea-4208-953f-cd6f28b75908?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aad6759b4-6cea-4208-953f-cd6f28b75908",
     "location": "🌐 Remote (US)",
     "locations": [
       "San Francisco, CA"
@@ -1183,7 +1240,7 @@
     "company": "Zip",
     "companyDomain": "ziphq.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/jvphppg",
+    "applyUrl": "https://www.landed.jobs/jobs/7a5a4201-48f6-4a1f-9642-1e96d1d50335?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A7a5a4201-48f6-4a1f-9642-1e96d1d50335",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -1215,7 +1272,7 @@
     "company": "Pika",
     "companyDomain": "pika.art",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/jvzpzlc",
+    "applyUrl": "https://www.landed.jobs/jobs/791ccd6c-2698-4707-b36d-f273410c9c2e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A791ccd6c-2698-4707-b36d-f273410c9c2e",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -1247,7 +1304,7 @@
     "company": "SentinelOne",
     "companyDomain": "sentinelone.com",
     "role": "Sr. GTM Engineer, Inbound",
-    "applyUrl": "https://go.landed.jobs/473lkwf",
+    "applyUrl": "https://www.landed.jobs/jobs/8f7761b1-0d3f-4106-88cb-fd9867c3abca?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A8f7761b1-0d3f-4106-88cb-fd9867c3abca",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -1282,7 +1339,7 @@
     "company": "Clara",
     "companyDomain": "askclara.com",
     "role": "Founding full-stack growth Engineer",
-    "applyUrl": "https://go.landed.jobs/w7f8zwp",
+    "applyUrl": "https://www.landed.jobs/jobs/e1d7f908-1797-480c-9e9e-575ce1782831?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ae1d7f908-1797-480c-9e9e-575ce1782831",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -1305,7 +1362,7 @@
     "company": "PointOne",
     "companyDomain": "pointone.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/pptnp3v",
+    "applyUrl": "https://www.landed.jobs/jobs/f04b8fb3-7dfe-4125-a9d5-c0b7c2ec6205?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Af04b8fb3-7dfe-4125-a9d5-c0b7c2ec6205",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -1334,7 +1391,7 @@
     "company": "Fictiv",
     "companyDomain": "fictiv.com",
     "role": "Senior AI Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/qsehowd",
+    "applyUrl": "https://www.landed.jobs/jobs/579eed77-215e-4ae5-a753-473d35e91209?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A579eed77-215e-4ae5-a753-473d35e91209",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -1356,7 +1413,7 @@
     "company": "Weave",
     "companyDomain": "weaveos.com",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/a00bpm6",
+    "applyUrl": "https://www.landed.jobs/jobs/f9456696-5d03-47aa-8669-a3a24733291b?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Af9456696-5d03-47aa-8669-a3a24733291b",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -1389,7 +1446,7 @@
     "company": "Navan",
     "companyDomain": "navan.com",
     "role": "Senior GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/jtcpd5w",
+    "applyUrl": "https://www.landed.jobs/jobs/96cc8015-d032-4d6a-8a64-c972007b28a8?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A96cc8015-d032-4d6a-8a64-c972007b28a8",
     "location": "Austin, TX · New York City, NY",
     "locations": [
       "Austin, TX",
@@ -1420,7 +1477,7 @@
     "company": "Navan",
     "companyDomain": "navan.com",
     "role": "Senior GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/i0vd4bx",
+    "applyUrl": "https://www.landed.jobs/jobs/075f20d0-d8da-4618-b335-8c56aab7e372?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A075f20d0-d8da-4618-b335-8c56aab7e372",
     "location": "Palo Alto, CA +2",
     "locations": [
       "Palo Alto, CA",
@@ -1452,7 +1509,7 @@
     "company": "Navan",
     "companyDomain": "navan.com",
     "role": "Senior GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/bqmgnfg",
+    "applyUrl": "https://www.landed.jobs/jobs/52f73989-d6ba-4e3f-b762-ff7949652cc4?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A52f73989-d6ba-4e3f-b762-ff7949652cc4",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -1488,7 +1545,7 @@
     "company": "depthfirst",
     "companyDomain": "depthfirst.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/iznlq8w",
+    "applyUrl": "https://www.landed.jobs/jobs/752fbc8a-385d-4376-ac27-1c05b811e8e5?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A752fbc8a-385d-4376-ac27-1c05b811e8e5",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -1518,7 +1575,7 @@
     "company": "Forgepoint",
     "companyDomain": "forgepoint.ai",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/mx93p2r",
+    "applyUrl": "https://www.landed.jobs/jobs/878220d1-0748-4ba2-a320-07503e24c809?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A878220d1-0748-4ba2-a320-07503e24c809",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -1549,7 +1606,7 @@
     "company": "Sauna by Wordware",
     "companyDomain": "sauna.ai",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/6m7xyqo",
+    "applyUrl": "https://www.landed.jobs/jobs/c28ceb75-4ce0-4427-b8af-21212368b5f3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ac28ceb75-4ce0-4427-b8af-21212368b5f3",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -1577,7 +1634,7 @@
     "company": "Pigment",
     "companyDomain": "gopigment.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/eshaxy1",
+    "applyUrl": "https://www.landed.jobs/jobs/afd53fb6-6f2d-4adb-a985-56367eb794ba?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aafd53fb6-6f2d-4adb-a985-56367eb794ba",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -1603,7 +1660,7 @@
     "company": "Marqeta",
     "companyDomain": "marqeta.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/pnyavxj",
+    "applyUrl": "https://www.landed.jobs/jobs/065aed16-a270-490d-ba8a-4142fe865ceb?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A065aed16-a270-490d-ba8a-4142fe865ceb",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -1639,7 +1696,7 @@
     "company": "Fizz",
     "companyDomain": "fizzsocial.app",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/ozkpp9v",
+    "applyUrl": "https://www.landed.jobs/jobs/20b74270-a9c7-4092-8991-891b97ee6698?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A20b74270-a9c7-4092-8991-891b97ee6698",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -1663,30 +1720,48 @@
     ]
   },
   {
-    "dedupeKey": "job:0b28995e-3858-4580-b6da-6b813e732472",
-    "companyId": "company_dce40a21252f1457bbd8496f616220f2",
-    "company": "Clay",
-    "companyDomain": "clay.com",
-    "role": "GTM Engineer Manager - Seller Efficiency",
-    "applyUrl": "https://go.landed.jobs/lbsjuif",
-    "location": "New York City, NY",
+    "dedupeKey": "job:7ab69d0c-78c8-4134-8d6d-ebf8d9b4de78",
+    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
+    "company": "n8n",
+    "companyDomain": "n8n.io",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/7ab69d0c-78c8-4134-8d6d-ebf8d9b4de78?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A7ab69d0c-78c8-4134-8d6d-ebf8d9b4de78",
+    "location": "🌐 Remote (Germany, Estonia, Latvia +17)",
     "locations": [
-      "New York City, NY"
+      "Germany",
+      "Estonia",
+      "Latvia",
+      "Slovenia",
+      "Netherlands",
+      "Hungary",
+      "Portugal",
+      "Poland",
+      "Serbia",
+      "Austria",
+      "Finland",
+      "Ireland",
+      "Bulgaria",
+      "Denmark",
+      "Belgium",
+      "Czechia",
+      "UK",
+      "Croatia",
+      "Spain",
+      "Greece"
     ],
-    "remote": "hybrid",
-    "region": "us",
+    "remote": "remote",
+    "region": "remote",
     "family": "software_engineering",
     "level": "",
     "skills": [
-      "APIs",
-      "webhooks",
-      "automation"
+      "go",
+      "AI agents"
     ],
-    "posted": "2026-08-31T20:16:51.687Z",
+    "posted": "2026-11-30T09:41:37.604Z",
     "companyTier": "A",
     "companyBadges": [
-      "$5B valuation",
-      "Series C"
+      "TrueUp Hot 200",
+      "$5.2B valuation"
     ]
   },
   {
@@ -1695,7 +1770,7 @@
     "company": "Voodoo",
     "companyDomain": "voodoo.io",
     "role": "AI Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/c7eby9i",
+    "applyUrl": "https://www.landed.jobs/jobs/d5c7d223-075d-40d8-bdd6-291841babf35?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ad5c7d223-075d-40d8-bdd6-291841babf35",
     "location": "Paris, France",
     "locations": [
       "Paris, France"
@@ -1718,7 +1793,7 @@
     "company": "Aircall",
     "companyDomain": "aircall.io",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/oev7vlz",
+    "applyUrl": "https://www.landed.jobs/jobs/4ecf6a27-94c5-477a-91bc-e6c352f39b5e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A4ecf6a27-94c5-477a-91bc-e6c352f39b5e",
     "location": "London, UK",
     "locations": [
       "London, UK"
@@ -1749,7 +1824,7 @@
     "company": "SigNoz",
     "companyDomain": "signoz.io",
     "role": "Growth Engineer, Open Source",
-    "applyUrl": "https://go.landed.jobs/drgmhf8",
+    "applyUrl": "https://www.landed.jobs/jobs/9e63279d-401b-42a4-bd1d-540c4708e5df?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A9e63279d-401b-42a4-bd1d-540c4708e5df",
     "location": "🌐 Remote (India)",
     "locations": [
       "India"
@@ -1769,12 +1844,34 @@
     ]
   },
   {
+    "dedupeKey": "job:d3afd1cb-587d-4489-a5d0-bf5d8cc4fcf7",
+    "companyId": "company_bb32a2f962aa5a9ccc10eb7c3c2ec637",
+    "company": "TestMu AI",
+    "companyDomain": "testmu.ai",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/d3afd1cb-587d-4489-a5d0-bf5d8cc4fcf7?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ad3afd1cb-587d-4489-a5d0-bf5d8cc4fcf7",
+    "location": "Noida, India",
+    "locations": [
+      "Noida, India"
+    ],
+    "remote": "",
+    "region": "india",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-11-26T07:48:46.610Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series D"
+    ]
+  },
+  {
     "dedupeKey": "job:d8b64519-0a8f-471f-a625-67ede2f33daa",
     "companyId": "company_1a0704e56339feb17f79aae596f1bd39",
     "company": "Cosuno",
     "companyDomain": "cosuno.de",
     "role": "GTM & Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/q9dr0n6",
+    "applyUrl": "https://www.landed.jobs/jobs/d8b64519-0a8f-471f-a625-67ede2f33daa?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ad8b64519-0a8f-471f-a625-67ede2f33daa",
     "location": "Berlin, Germany",
     "locations": [
       "Berlin, Germany"
@@ -1800,7 +1897,7 @@
     "company": "Ionos",
     "companyDomain": "ionos.com",
     "role": "AI GTM Engineer (f/m/d) B2B Sales",
-    "applyUrl": "https://go.landed.jobs/1eobwpd",
+    "applyUrl": "https://www.landed.jobs/jobs/22d5a448-b7f7-44dd-bce3-a1a681331e4d?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A22d5a448-b7f7-44dd-bce3-a1a681331e4d",
     "location": "Otto-Ostrowski-Straße 7, 10249 Berlin · IONOS SE",
     "locations": [
       "Otto-Ostrowski-Straße 7, 10249 Berlin",
@@ -1829,7 +1926,7 @@
     "company": "Bunch",
     "companyDomain": "bunch.live",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/567m6d9",
+    "applyUrl": "https://www.landed.jobs/jobs/ebdf2212-e473-490f-98eb-e5597ec91bc6?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aebdf2212-e473-490f-98eb-e5597ec91bc6",
     "location": "London, UK",
     "locations": [
       "London, UK"
@@ -1851,7 +1948,7 @@
     "company": "Bunch",
     "companyDomain": "bunch.live",
     "role": "GTM Engineer (f/m/d)",
-    "applyUrl": "https://go.landed.jobs/p56ms3c",
+    "applyUrl": "https://www.landed.jobs/jobs/d86d67c9-ce18-4ead-bc27-32f1a50672a7?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ad86d67c9-ce18-4ead-bc27-32f1a50672a7",
     "location": "Berlin, Germany",
     "locations": [
       "Berlin, Germany"
@@ -1873,7 +1970,7 @@
     "company": "Planhat",
     "companyDomain": "planhat.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/ibfhikz",
+    "applyUrl": "https://www.landed.jobs/jobs/9f687ec3-96b3-47f3-b141-cd7e76333b77?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A9f687ec3-96b3-47f3-b141-cd7e76333b77",
     "location": "London, UK",
     "locations": [
       "London, UK"
@@ -1902,7 +1999,7 @@
     "company": "Pragmatike",
     "companyDomain": "pragmatike.com",
     "role": "GTM Engineer (Singapore Time)",
-    "applyUrl": "https://go.landed.jobs/r5auoa0",
+    "applyUrl": "https://www.landed.jobs/jobs/62a285d5-6468-48ac-a8c0-8f035a360fbe?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A62a285d5-6468-48ac-a8c0-8f035a360fbe",
     "location": "🌐 Remote (Singapore)",
     "locations": [
       "Singapore",
@@ -1933,7 +2030,7 @@
     "company": "beehiiv",
     "companyDomain": "beehiiv.com",
     "role": "Growth Engineer (Global)",
-    "applyUrl": "https://go.landed.jobs/3frifpw",
+    "applyUrl": "https://www.landed.jobs/jobs/e5873885-153b-46de-931e-a27f322fee47?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ae5873885-153b-46de-931e-a27f322fee47",
     "location": "🌐 Remote",
     "locations": [],
     "remote": "remote",
@@ -1956,7 +2053,7 @@
     "company": "Showpad",
     "companyDomain": "showpad.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/rpckhh9",
+    "applyUrl": "https://www.landed.jobs/jobs/15cd38f7-cbf8-495b-a467-2ca5df67024e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A15cd38f7-cbf8-495b-a467-2ca5df67024e",
     "location": "Pune, India",
     "locations": [
       "Pune, India"
@@ -1991,7 +2088,7 @@
     "company": "Gorgias",
     "companyDomain": "gorgias.com",
     "role": "GTM Engineer - Growth",
-    "applyUrl": "https://go.landed.jobs/gcgrlgy",
+    "applyUrl": "https://www.landed.jobs/jobs/e4f95477-5a77-41b3-a2f8-255228aea01d?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ae4f95477-5a77-41b3-a2f8-255228aea01d",
     "location": "Toronto, Canada",
     "locations": [
       "Toronto, Canada"
@@ -2026,7 +2123,7 @@
     "company": "Gorgias",
     "companyDomain": "gorgias.com",
     "role": "GTM Engineer - Growth",
-    "applyUrl": "https://go.landed.jobs/4c0bpfr",
+    "applyUrl": "https://www.landed.jobs/jobs/d8263b13-0786-449d-b469-2f9c703c8bb3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ad8263b13-0786-449d-b469-2f9c703c8bb3",
     "location": "Belgrade, Serbia",
     "locations": [
       "Belgrade, Serbia"
@@ -2062,7 +2159,7 @@
     "company": "Gorgias",
     "companyDomain": "gorgias.com",
     "role": "GTM Engineer - Growth",
-    "applyUrl": "https://go.landed.jobs/rbs9mtb",
+    "applyUrl": "https://www.landed.jobs/jobs/1c9ef06c-7770-469e-b4d4-da1dedd2b55f?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A1c9ef06c-7770-469e-b4d4-da1dedd2b55f",
     "location": "Paris, France",
     "locations": [
       "Paris, France"
@@ -2098,7 +2195,7 @@
     "company": "Multiverse",
     "companyDomain": "playmultiverse.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/qw5xeng",
+    "applyUrl": "https://www.landed.jobs/jobs/2c0b2cd8-0160-4097-ab3d-77c0df545598?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2c0b2cd8-0160-4097-ab3d-77c0df545598",
     "location": "London, UK",
     "locations": [
       "London, UK"
@@ -2133,7 +2230,7 @@
     "company": "ComplyAdvantage",
     "companyDomain": "complyadvantage.com",
     "role": "Founding GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/qx38ur9",
+    "applyUrl": "https://www.landed.jobs/jobs/6e3493b6-e139-4b95-87d8-61f2fcdc77bd?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A6e3493b6-e139-4b95-87d8-61f2fcdc77bd",
     "location": "London, UK",
     "locations": [
       "London, UK"
@@ -2157,7 +2254,7 @@
     "company": "Plentific",
     "companyDomain": "plentific.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/w4sga2z",
+    "applyUrl": "https://www.landed.jobs/jobs/dd5b3a2a-e5ec-4319-ad0c-a39a1609f7cf?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Add5b3a2a-e5ec-4319-ad0c-a39a1609f7cf",
     "location": "London, UK",
     "locations": [
       "London, UK"
@@ -2186,7 +2283,7 @@
     "company": "Plotline",
     "companyDomain": "plotline.so",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/ba4gvz7",
+    "applyUrl": "https://www.landed.jobs/jobs/ede45e9a-618e-4c2f-9fcf-f3a6c4e10a8b?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aede45e9a-618e-4c2f-9fcf-f3a6c4e10a8b",
     "location": "Bengaluru, India",
     "locations": [
       "Bengaluru, India"
@@ -2211,7 +2308,7 @@
     "company": "DataSnipper",
     "companyDomain": "datasnipper.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://go.landed.jobs/e8dnzra",
+    "applyUrl": "https://www.landed.jobs/jobs/9963733c-4255-414f-a912-8140ad13bf8f?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A9963733c-4255-414f-a912-8140ad13bf8f",
     "location": "Amsterdam, Netherlands",
     "locations": [
       "Amsterdam, Netherlands"
@@ -2240,7 +2337,7 @@
     "company": "Lovable",
     "companyDomain": "lovable.dev",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/v9cs1tw",
+    "applyUrl": "https://www.landed.jobs/jobs/11a7c0d2-e72e-48ad-8c15-874e9ba708df?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A11a7c0d2-e72e-48ad-8c15-874e9ba708df",
     "location": "London, UK",
     "locations": [
       "London, UK"
@@ -2266,7 +2363,7 @@
     "company": "eGroup",
     "companyDomain": "egroup.io",
     "role": "(Senior) AI Web & GTM Engineer (f/m/d)",
-    "applyUrl": "https://go.landed.jobs/c0l70og",
+    "applyUrl": "https://www.landed.jobs/jobs/01192149-69fc-4c38-853f-04d98ec7dcc3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A01192149-69fc-4c38-853f-04d98ec7dcc3",
     "location": "Berlin, Germany",
     "locations": [
       "Berlin, Germany"
@@ -2288,7 +2385,7 @@
     "company": "Lovable",
     "companyDomain": "lovable.dev",
     "role": "Marketing Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/mu1sgyb",
+    "applyUrl": "https://www.landed.jobs/jobs/2354ca3f-d8a5-4aa8-8414-6b14e747dda5?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2354ca3f-d8a5-4aa8-8414-6b14e747dda5",
     "location": "London, UK",
     "locations": [
       "London, UK"
@@ -2316,7 +2413,7 @@
     "company": "Speechmatics",
     "companyDomain": "speechmatics.com",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/04hg9xt",
+    "applyUrl": "https://www.landed.jobs/jobs/b86553a3-45fe-4777-9608-f75e9a6672db?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ab86553a3-45fe-4777-9608-f75e9a6672db",
     "location": "Belgrade, Serbia",
     "locations": [
       "Belgrade, Serbia"
@@ -2342,7 +2439,7 @@
     "company": "Coverage Cat",
     "companyDomain": "coveragecat.com",
     "role": "[PAUSED] Growth Engineer (Contract)",
-    "applyUrl": "https://go.landed.jobs/3fmnz37",
+    "applyUrl": "https://www.landed.jobs/jobs/91bba26b-4bfb-4634-b731-014e82abbe30?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A91bba26b-4bfb-4634-b731-014e82abbe30",
     "location": "🌐 Remote",
     "locations": [],
     "remote": "remote",
@@ -2363,7 +2460,7 @@
     "company": "Brickanta",
     "companyDomain": "brickanta.com",
     "role": "GTM Engineer - build the bridge between product and revenue",
-    "applyUrl": "https://go.landed.jobs/yrh8aa6",
+    "applyUrl": "https://www.landed.jobs/jobs/2f03c9da-cc97-4f69-aac2-afab30c71d28?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2f03c9da-cc97-4f69-aac2-afab30c71d28",
     "location": "Stockholm, Sweden",
     "locations": [
       "Stockholm, Sweden"
@@ -2386,7 +2483,7 @@
     "company": "Future",
     "companyDomain": "future.co",
     "role": "Full-Stack Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/a6tm93c",
+    "applyUrl": "https://www.landed.jobs/jobs/436ab43e-ea96-4fe7-899a-5181e6ee9860?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A436ab43e-ea96-4fe7-899a-5181e6ee9860",
     "location": "🌐 Remote",
     "locations": [
       "Remote"
@@ -2411,7 +2508,7 @@
     "company": "Peec AI",
     "companyDomain": "peec.ai",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/na3ylyo",
+    "applyUrl": "https://www.landed.jobs/jobs/fe46a6f4-ab19-4f48-a1de-03ba18c9219e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Afe46a6f4-ab19-4f48-a1de-03ba18c9219e",
     "location": "Berlin, Germany",
     "locations": [
       "Berlin, Germany"
@@ -2444,7 +2541,7 @@
     "company": "Granola",
     "companyDomain": "granola.so",
     "role": "Growth Engineer",
-    "applyUrl": "https://go.landed.jobs/0997p7r",
+    "applyUrl": "https://www.landed.jobs/jobs/864f28de-799d-4b64-8ce9-b2a65a90d379?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A864f28de-799d-4b64-8ce9-b2a65a90d379",
     "location": "London, UK",
     "locations": [
       "London, UK"
