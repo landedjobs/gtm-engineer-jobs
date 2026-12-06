@@ -1,5 +1,33 @@
 [
   {
+    "dedupeKey": "job:667779d1-18a0-4cbc-803f-d6400143c386",
+    "companyId": "company_38a66f9eb8b1b1888b86733e4e4f49f4",
+    "company": "Proofpoint",
+    "companyDomain": "proofpoint.com",
+    "role": "AI GTM Engineer Intern - Marketing Intelligence",
+    "applyUrl": "https://www.landed.jobs/jobs/667779d1-18a0-4cbc-803f-d6400143c386?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A667779d1-18a0-4cbc-803f-d6400143c386",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "intern",
+    "skills": [
+      "AI agents",
+      "Python",
+      "TypeScript",
+      "SQL"
+    ],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$12.3B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:0ce86392-e6ba-4f04-8fe0-a5bb555a41e1",
     "companyId": "company_dce40a21252f1457bbd8496f616220f2",
     "company": "Clay",
@@ -49,38 +77,6 @@
     "companyBadges": [
       "TrueUp EdTech 50",
       "$1.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:926bc6cd-40f6-4b03-9df2-2a6ce18f07ea",
-    "companyId": "company_cf0f4f756728eba78dd85d7cf3358e9d",
-    "company": "Perplexity",
-    "companyDomain": "perplexity.ai",
-    "role": "Member of Technical Staff (GTM Engineer, Growth)",
-    "applyUrl": "https://www.landed.jobs/jobs/926bc6cd-40f6-4b03-9df2-2a6ce18f07ea?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A926bc6cd-40f6-4b03-9df2-2a6ce18f07ea",
-    "location": "San Francisco, CA · New York City, NY",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "TypeScript/React",
-      "Python",
-      "SQL",
-      "Snowflake",
-      "dbt",
-      "REST APIs",
-      "webhooks"
-    ],
-    "posted": "2026-11-04T01:02:06.380Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$18B valuation"
     ]
   },
   {
@@ -216,36 +212,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$800M valuation",
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:38fb45a6-b83e-4eb1-9451-1fa2b3a31bfc",
-    "companyId": "company_d25d265deba46773f40a5346772fdee1",
-    "company": "Krea",
-    "companyDomain": "krea.ai",
-    "role": "Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/38fb45a6-b83e-4eb1-9451-1fa2b3a31bfc?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A38fb45a6-b83e-4eb1-9451-1fa2b3a31bfc",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "SvelteKit",
-      "TypeScript",
-      "ClickHouse",
-      "Postgres",
-      "SQL",
-      "Stripe"
-    ],
-    "posted": "2026-11-05T22:32:57.055Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$500M valuation",
       "Series B"
     ]
   },
@@ -563,6 +529,36 @@
     ]
   },
   {
+    "dedupeKey": "job:38fb45a6-b83e-4eb1-9451-1fa2b3a31bfc",
+    "companyId": "company_d25d265deba46773f40a5346772fdee1",
+    "company": "Krea",
+    "companyDomain": "krea.ai",
+    "role": "Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/38fb45a6-b83e-4eb1-9451-1fa2b3a31bfc?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A38fb45a6-b83e-4eb1-9451-1fa2b3a31bfc",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "SvelteKit",
+      "TypeScript",
+      "ClickHouse",
+      "Postgres",
+      "SQL",
+      "Stripe"
+    ],
+    "posted": "2026-11-05T22:32:57.055Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$500M valuation",
+      "Series B"
+    ]
+  },
+  {
     "dedupeKey": "job:34a6e01f-542b-4d3a-83d5-b081ebc4b00e",
     "companyId": "company_681b3185fe72de9af9a47af1b5539e58",
     "company": "Discern",
@@ -586,6 +582,38 @@
     "posted": "2026-11-04T19:09:45.336Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:926bc6cd-40f6-4b03-9df2-2a6ce18f07ea",
+    "companyId": "company_cf0f4f756728eba78dd85d7cf3358e9d",
+    "company": "Perplexity",
+    "companyDomain": "perplexity.ai",
+    "role": "Member of Technical Staff (GTM Engineer, Growth)",
+    "applyUrl": "https://www.landed.jobs/jobs/926bc6cd-40f6-4b03-9df2-2a6ce18f07ea?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A926bc6cd-40f6-4b03-9df2-2a6ce18f07ea",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "TypeScript/React",
+      "Python",
+      "SQL",
+      "Snowflake",
+      "dbt",
+      "REST APIs",
+      "webhooks"
+    ],
+    "posted": "2026-11-04T01:02:06.380Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$18B valuation"
+    ]
   },
   {
     "dedupeKey": "job:75cf773e-efe4-47ed-b31d-5771b8c3ac10",
@@ -947,6 +975,39 @@
     "companyBadges": [
       "Series B"
     ]
+  },
+  {
+    "dedupeKey": "job:50df718c-b1b5-4e9e-b238-eee62650cd27",
+    "companyId": "company_639fed44829947b1afad3ff671e216be",
+    "company": "BitSight",
+    "companyDomain": "bitsight.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/50df718c-b1b5-4e9e-b238-eee62650cd27?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A50df718c-b1b5-4e9e-b238-eee62650cd27",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "SQL",
+      "Python",
+      "JavaScript/TypeScript",
+      "API and webhook",
+      "Salesforce",
+      "Clay",
+      "Workato",
+      "n8n",
+      "Zapier",
+      "Snowflake",
+      "Looker",
+      "LLM-powered or agentic workflows"
+    ],
+    "posted": "2026-10-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:e824b93b-0517-447c-9f04-9546f96609f1",
@@ -1381,9 +1442,10 @@
     "companyDomain": "ziphq.com",
     "role": "GTM Engineer",
     "applyUrl": "https://www.landed.jobs/jobs/7a5a4201-48f6-4a1f-9642-1e96d1d50335?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A7a5a4201-48f6-4a1f-9642-1e96d1d50335",
-    "location": "San Francisco, CA",
+    "location": "San Francisco, CA · New York City, NY",
     "locations": [
-      "San Francisco, CA"
+      "San Francisco, CA",
+      "New York City, NY"
     ],
     "remote": "hybrid",
     "region": "us",
@@ -2028,6 +2090,28 @@
     ]
   },
   {
+    "dedupeKey": "job:1652568a-e7e5-40d6-8ae0-dd971c689ea2",
+    "companyId": "company_366289432b214eda008bcda0b040e42d",
+    "company": "Reo.Dev",
+    "companyDomain": "reo.dev",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/1652568a-e7e5-40d6-8ae0-dd971c689ea2?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A1652568a-e7e5-40d6-8ae0-dd971c689ea2",
+    "location": "Bengaluru, India",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "remote": "",
+    "region": "india",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "marketing automation"
+    ],
+    "posted": "2026-11-25T03:24:34.950Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:d8b64519-0a8f-471f-a625-67ede2f33daa",
     "companyId": "company_1a0704e56339feb17f79aae596f1bd39",
     "company": "Cosuno",
@@ -2489,28 +2573,6 @@
       "TrueUp AI 50",
       "$13.3B valuation"
     ]
-  },
-  {
-    "dedupeKey": "job:01192149-69fc-4c38-853f-04d98ec7dcc3",
-    "companyId": "company_76c58098a269d989b625bfc7216f49a7",
-    "company": "eGroup",
-    "companyDomain": "egroup.io",
-    "role": "(Senior) AI Web & GTM Engineer (f/m/d)",
-    "applyUrl": "https://www.landed.jobs/jobs/01192149-69fc-4c38-853f-04d98ec7dcc3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A01192149-69fc-4c38-853f-04d98ec7dcc3",
-    "location": "Berlin, Germany",
-    "locations": [
-      "Berlin, Germany"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "marketing automation"
-    ],
-    "posted": "2026-10-07T09:36:52.000Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:2354ca3f-d8a5-4aa8-8414-6b14e747dda5",
