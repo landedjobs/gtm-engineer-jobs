@@ -1,30 +1,115 @@
 [
   {
-    "dedupeKey": "job:667779d1-18a0-4cbc-803f-d6400143c386",
-    "companyId": "company_38a66f9eb8b1b1888b86733e4e4f49f4",
-    "company": "Proofpoint",
-    "companyDomain": "proofpoint.com",
-    "role": "AI GTM Engineer Intern - Marketing Intelligence",
-    "applyUrl": "https://www.landed.jobs/jobs/667779d1-18a0-4cbc-803f-d6400143c386?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A667779d1-18a0-4cbc-803f-d6400143c386",
-    "location": "Sunnyvale, CA",
+    "dedupeKey": "job:8beb23fa-f14c-46a5-ae29-16c35f14100c",
+    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
+    "company": "Tailscale",
+    "companyDomain": "tailscale.com",
+    "role": "Product Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/8beb23fa-f14c-46a5-ae29-16c35f14100c?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A8beb23fa-f14c-46a5-ae29-16c35f14100c",
+    "location": "🌐 Remote (US, Canada)",
     "locations": [
-      "Sunnyvale, CA"
+      "US",
+      "Canada"
     ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "intern",
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "Product strategy",
+      "Golang"
+    ],
+    "posted": "2026-12-08T20:07:13.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$1.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c150221e-3e5a-472b-9d36-1ae7ecb41ed3",
+    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
+    "company": "Tailscale",
+    "companyDomain": "tailscale.com",
+    "role": "Product Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c150221e-3e5a-472b-9d36-1ae7ecb41ed3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ac150221e-3e5a-472b-9d36-1ae7ecb41ed3",
+    "location": "🌐 Remote (Canada, US)",
+    "locations": [
+      "Canada",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "Product strategy",
+      "Golang"
+    ],
+    "posted": "2026-12-08T20:07:10.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$1.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:7b43d0ae-1890-4a24-b05b-52794c0f1df5",
+    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
+    "company": "Tailscale",
+    "companyDomain": "tailscale.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/7b43d0ae-1890-4a24-b05b-52794c0f1df5?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A7b43d0ae-1890-4a24-b05b-52794c0f1df5",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL"
+    ],
+    "posted": "2026-12-07T23:34:08.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$1.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:18b0c869-e80f-4a98-881f-39ac45fb5361",
+    "companyId": "company_08a07ef1a38da36f3dd7ae9ba6b2e71c",
+    "company": "Temporal Technologies",
+    "companyDomain": "temporal.io",
+    "role": "Staff Growth Engineer, Marketing Growth",
+    "applyUrl": "https://www.landed.jobs/jobs/18b0c869-e80f-4a98-881f-39ac45fb5361?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A18b0c869-e80f-4a98-881f-39ac45fb5361",
+    "location": "🌐 Remote (US, Canada)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "staff",
     "skills": [
       "AI agents",
       "Python",
       "TypeScript",
-      "SQL"
+      "Go",
+      "AWS",
+      "CI/CD",
+      "Salesforce",
+      "Marketo"
     ],
-    "posted": "2026-12-03T00:00:00.000Z",
+    "posted": "2026-12-07T17:26:12.063Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Security 50",
-      "$12.3B valuation"
+      "$12.6B valuation",
+      "Series D"
     ]
   },
   {
@@ -197,6 +282,48 @@
       "YC S25",
       "Seed"
     ]
+  },
+  {
+    "dedupeKey": "job:97bd37a6-e618-4a07-9286-4146cf77f7ca",
+    "companyId": "company_ece3002b5d82466da16d037689a64b5a",
+    "company": "Wafer",
+    "companyDomain": "wafer.ai",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/97bd37a6-e618-4a07-9286-4146cf77f7ca?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A97bd37a6-e618-4a07-9286-4146cf77f7ca",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-09T00:45:50.082Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:19f0fd7a-24e3-4935-b536-4fabf1d17423",
+    "companyId": "company_388a61a26169954ad134bcd4a68dbbb3",
+    "company": "Coursedog",
+    "companyDomain": "coursedog.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/19f0fd7a-24e3-4935-b536-4fabf1d17423?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A19f0fd7a-24e3-4935-b536-4fabf1d17423",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-07T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:c8eb4cfa-bb43-4c48-8677-0a9d42f5eb4b",
@@ -1739,115 +1866,57 @@
     ]
   },
   {
-    "dedupeKey": "job:c28ceb75-4ce0-4427-b8af-21212368b5f3",
-    "companyId": "company_3552d2093cb6b8971e3bc1a4a4fa63f3",
-    "company": "Sauna by Wordware",
-    "companyDomain": "sauna.ai",
-    "role": "Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/c28ceb75-4ce0-4427-b8af-21212368b5f3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ac28ceb75-4ce0-4427-b8af-21212368b5f3",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "TypeScript and React",
-      "SQL and PostHog",
-      "Meta Conversions API",
-      "Google Ads conversion tracking",
-      "GTM"
-    ],
-    "posted": "2026-09-10T22:12:56.709Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:36a6efdd-b13c-4d9b-9bb1-940178bc001b",
-    "companyId": "company_e98cc9a687f487503e7ad829facb6d2a",
-    "company": "ASG",
-    "companyDomain": "bytraject.com",
+    "dedupeKey": "job:7e7fa72b-9b5e-4ce7-b67c-6927a439613b",
+    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
+    "company": "Tailscale",
+    "companyDomain": "tailscale.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/36a6efdd-b13c-4d9b-9bb1-940178bc001b?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A36a6efdd-b13c-4d9b-9bb1-940178bc001b",
-    "location": "Walnut Creek, CA",
+    "applyUrl": "https://www.landed.jobs/jobs/7e7fa72b-9b5e-4ce7-b67c-6927a439613b?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A7e7fa72b-9b5e-4ce7-b67c-6927a439613b",
+    "location": "🌐 Remote (UK)",
     "locations": [
-      "Walnut Creek, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-09-10T15:46:43.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:afd53fb6-6f2d-4adb-a985-56367eb794ba",
-    "companyId": "company_41cdcb5378aad4bfa19657b1f3dcafba",
-    "company": "Pigment",
-    "companyDomain": "gopigment.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/afd53fb6-6f2d-4adb-a985-56367eb794ba?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aafd53fb6-6f2d-4adb-a985-56367eb794ba",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "Salesforce",
-      "LLMs",
-      "prompting"
-    ],
-    "posted": "2026-09-10T01:25:06.695Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:065aed16-a270-490d-ba8a-4142fe865ceb",
-    "companyId": "company_1a0a77df852aad6ad9d9f3a41af201de",
-    "company": "Marqeta",
-    "companyDomain": "marqeta.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/065aed16-a270-490d-ba8a-4142fe865ceb?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A065aed16-a270-490d-ba8a-4142fe865ceb",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
+      "UK"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "software_engineering",
-    "level": "senior",
+    "level": "",
     "skills": [
-      "Clay",
-      "Apollo",
-      "Marketo",
-      "Salesforce",
-      "Demandbase",
-      "Gong",
-      "LLMs",
-      "prompt engineering",
-      "APIs",
-      "webhooks",
+      "Python",
       "JavaScript",
-      "Python"
+      "SQL"
     ],
-    "posted": "2026-09-09T19:08:45.208Z",
-    "companyTier": "B",
+    "posted": "2026-12-07T23:34:12.000Z",
+    "companyTier": "A",
     "companyBadges": [
-      "$1.7B valuation",
-      "Public"
+      "TrueUp Open Source 50",
+      "$1.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:60e051c3-1cbd-4180-be51-44f2faaaed7f",
+    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
+    "company": "Tailscale",
+    "companyDomain": "tailscale.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/60e051c3-1cbd-4180-be51-44f2faaaed7f?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A60e051c3-1cbd-4180-be51-44f2faaaed7f",
+    "location": "🌐 Remote (Canada)",
+    "locations": [
+      "Canada"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL"
+    ],
+    "posted": "2026-12-07T23:34:05.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$1.5B valuation"
     ]
   },
   {
@@ -1916,6 +1985,36 @@
     "companyBadges": [
       "TrueUp Digital Media 50",
       "$2.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:6df86876-b697-4fa1-9bf7-9fe95d091d07",
+    "companyId": "company_0a8ab8260dd09483a3c8d681a37bfa78",
+    "company": "Papaya Global",
+    "companyDomain": "papayaglobal.com",
+    "role": "AI GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/6df86876-b697-4fa1-9bf7-9fe95d091d07?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A6df86876-b697-4fa1-9bf7-9fe95d091d07",
+    "location": "London, UK",
+    "locations": [
+      "London, UK"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "LLM",
+      "observability",
+      "AI agents",
+      "REST APIs",
+      "Python",
+      "JavaScript"
+    ],
+    "posted": "2026-12-08T00:56:59.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.7B valuation",
+      "Series D"
     ]
   },
   {
@@ -2548,7 +2647,9 @@
     "region": "remote",
     "family": "software_engineering",
     "level": "entry",
-    "skills": [],
+    "skills": [
+      "Growth design"
+    ],
     "posted": "2026-09-18T06:36:30.804Z",
     "companyTier": "B",
     "companyBadges": [
