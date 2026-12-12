@@ -1,5 +1,82 @@
 [
   {
+    "dedupeKey": "job:1429e9a8-6fd9-4df2-9942-d2bc93aeb0d3",
+    "companyId": "company_ac06729de80abd9101cbd828a666728f",
+    "company": "Drata",
+    "companyDomain": "drata.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/1429e9a8-6fd9-4df2-9942-d2bc93aeb0d3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A1429e9a8-6fd9-4df2-9942-d2bc93aeb0d3",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "go",
+      "AI agents",
+      "HubSpot",
+      "Salesforce"
+    ],
+    "posted": "2026-12-10T17:08:50.086Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$2B valuation",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:51436240-e793-4e6f-8d99-42b8e20c75e2",
+    "companyId": "company_dce40a21252f1457bbd8496f616220f2",
+    "company": "Clay",
+    "companyDomain": "clay.com",
+    "role": "GTM Engineer (Sales Assist)",
+    "applyUrl": "https://www.landed.jobs/jobs/51436240-e793-4e6f-8d99-42b8e20c75e2?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A51436240-e793-4e6f-8d99-42b8e20c75e2",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-09T22:09:36.130Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$5B valuation",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:0f63af13-46d4-465e-975f-7149e561b9a8",
+    "companyId": "company_e96935dc34ea0b379466da7da9a2cbb8",
+    "company": "Equinix",
+    "companyDomain": "equinix.com",
+    "role": "Senior GTM Engineer, Pipeline Generation",
+    "applyUrl": "https://www.landed.jobs/jobs/0f63af13-46d4-465e-975f-7149e561b9a8?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A0f63af13-46d4-465e-975f-7149e561b9a8",
+    "location": "Redwood City, CA +3",
+    "locations": [
+      "Redwood City, CA",
+      "Toronto, Canada",
+      "Denver, CO",
+      "Tampa, FL"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-09T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Real Estate Tech 50",
+      "$101B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:8beb23fa-f14c-46a5-ae29-16c35f14100c",
     "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
     "company": "Tailscale",
@@ -113,29 +190,6 @@
     ]
   },
   {
-    "dedupeKey": "job:0ce86392-e6ba-4f04-8fe0-a5bb555a41e1",
-    "companyId": "company_dce40a21252f1457bbd8496f616220f2",
-    "company": "Clay",
-    "companyDomain": "clay.com",
-    "role": "GTM Engineer (Sales Assist)",
-    "applyUrl": "https://www.landed.jobs/jobs/0ce86392-e6ba-4f04-8fe0-a5bb555a41e1?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A0ce86392-e6ba-4f04-8fe0-a5bb555a41e1",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-02T16:29:52.436Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$5B valuation",
-      "Series C"
-    ]
-  },
-  {
     "dedupeKey": "job:578039d8-ddba-417f-b447-fdddadaa298c",
     "companyId": "company_203dd412c0f10c21e81c3aca3e7b791a",
     "company": "1Password",
@@ -170,6 +224,61 @@
     "companyBadges": [
       "TrueUp Security 50",
       "$6.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:479b3436-6d6a-482a-b0bb-6afaa176f77f",
+    "companyId": "company_80fe434ab57dce0ecab0595bb93c895f",
+    "company": "Navan",
+    "companyDomain": "navan.com",
+    "role": "Senior GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/479b3436-6d6a-482a-b0bb-6afaa176f77f?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A479b3436-6d6a-482a-b0bb-6afaa176f77f",
+    "location": "Palo Alto, CA +2",
+    "locations": [
+      "Palo Alto, CA",
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "LLM",
+      "Salesforce"
+    ],
+    "posted": "2026-12-10T19:17:15.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$6.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:841dec7e-61d0-4808-9991-aec43b902765",
+    "companyId": "company_80fe434ab57dce0ecab0595bb93c895f",
+    "company": "Navan",
+    "companyDomain": "navan.com",
+    "role": "Senior GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/841dec7e-61d0-4808-9991-aec43b902765?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A841dec7e-61d0-4808-9991-aec43b902765",
+    "location": "New York City, NY · Palo Alto, CA",
+    "locations": [
+      "New York City, NY",
+      "Palo Alto, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "LLM",
+      "Salesforce"
+    ],
+    "posted": "2026-12-10T00:26:07.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$6.8B valuation",
+      "Public"
     ]
   },
   {
@@ -227,59 +336,30 @@
     ]
   },
   {
-    "dedupeKey": "job:a4709641-7ec7-4af0-83c3-c3e0f6cc9c00",
-    "companyId": "company_9269ce0462b0518683d37ee03cfd4189",
-    "company": "SPS Commerce",
-    "companyDomain": "spscommerce.com",
+    "dedupeKey": "job:08cebab3-294f-4db4-9d80-0d87a1269818",
+    "companyId": "company_2ecbd801ae1b7cdac91d7c8959b3b2a8",
+    "company": "Forgepoint",
+    "companyDomain": "forgepoint.ai",
     "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/a4709641-7ec7-4af0-83c3-c3e0f6cc9c00?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aa4709641-7ec7-4af0-83c3-c3e0f6cc9c00",
-    "location": "🌐 Remote (US)",
+    "applyUrl": "https://www.landed.jobs/jobs/08cebab3-294f-4db4-9d80-0d87a1269818?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A08cebab3-294f-4db4-9d80-0d87a1269818",
+    "location": "New York City, NY",
     "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:43b451e7-0512-42ea-8cf9-3f30b66ff755",
-    "companyId": "company_a3e6ba3ecb7654b9773b4fed46e71bc6",
-    "company": "NOX METALS",
-    "companyDomain": "noxmetals.co",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/43b451e7-0512-42ea-8cf9-3f30b66ff755?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A43b451e7-0512-42ea-8cf9-3f30b66ff755",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
+      "New York City, NY"
     ],
     "remote": "",
     "region": "us",
     "family": "software_engineering",
     "level": "",
     "skills": [
+      "go",
+      "LLM",
       "TypeScript",
-      "js",
-      "React",
-      "Next.js",
-      "PostgreSQL",
-      "marketing automation",
-      "SEO",
-      "paid acquisition"
+      "NodeJS",
+      "PostgreSQL"
     ],
-    "posted": "2026-11-10T21:52:06.230Z",
-    "companyTier": "B",
+    "posted": "2026-12-09T14:09:01.085Z",
+    "companyTier": "C",
     "companyBadges": [
-      "YC S25",
       "Seed"
     ]
   },
@@ -550,6 +630,31 @@
     ]
   },
   {
+    "dedupeKey": "job:a4709641-7ec7-4af0-83c3-c3e0f6cc9c00",
+    "companyId": "company_9269ce0462b0518683d37ee03cfd4189",
+    "company": "SPS Commerce",
+    "companyDomain": "spscommerce.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/a4709641-7ec7-4af0-83c3-c3e0f6cc9c00?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aa4709641-7ec7-4af0-83c3-c3e0f6cc9c00",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-11-12T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$2.6B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:84fea72e-b553-4efc-9e41-e2bfbcd34475",
     "companyId": "company_c2d798e446f32fab6c4ce023c2d8a941",
     "company": "Pragmatike",
@@ -581,6 +686,40 @@
     "posted": "2026-11-11T15:22:35.093Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:43b451e7-0512-42ea-8cf9-3f30b66ff755",
+    "companyId": "company_a3e6ba3ecb7654b9773b4fed46e71bc6",
+    "company": "NOX METALS",
+    "companyDomain": "noxmetals.co",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/43b451e7-0512-42ea-8cf9-3f30b66ff755?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A43b451e7-0512-42ea-8cf9-3f30b66ff755",
+    "location": "San Francisco, CA +2",
+    "locations": [
+      "San Francisco, CA",
+      "Los Angeles, CA",
+      "Detroit, MI"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "TypeScript",
+      "js",
+      "React",
+      "Next.js",
+      "PostgreSQL",
+      "marketing automation",
+      "SEO",
+      "paid acquisition"
+    ],
+    "posted": "2026-11-10T21:52:06.230Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S25",
+      "Seed"
+    ]
   },
   {
     "dedupeKey": "job:2aa83b46-7976-42e2-81ea-9a4b3fd0783f",
@@ -893,41 +1032,6 @@
       "APIs"
     ],
     "posted": "2026-10-30T13:54:35.393Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:c257adbc-40db-4e58-bf72-ddff4fe3f585",
-    "companyId": "company_b30d876b7b70f73b0677635b8419c980",
-    "company": "Vantage",
-    "companyDomain": "vantage.sh",
-    "role": "Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/c257adbc-40db-4e58-bf72-ddff4fe3f585?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ac257adbc-40db-4e58-bf72-ddff4fe3f585",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "JavaScript",
-      "APIs",
-      "webhooks",
-      "data integrations",
-      "automation platforms",
-      "Salesforce",
-      "HubSpot",
-      "SQL",
-      "data pipelines",
-      "analytics platforms",
-      "CRM data models"
-    ],
-    "posted": "2026-10-29T20:32:06.086Z",
     "companyTier": "C",
     "companyBadges": [
       "Series A"
@@ -1317,32 +1421,6 @@
     ]
   },
   {
-    "dedupeKey": "job:cf264640-6e86-471b-b534-775515ed67b0",
-    "companyId": "company_344f8b9378a0dae5084c72629d895e24",
-    "company": "Forus",
-    "companyDomain": "forus.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/cf264640-6e86-471b-b534-775515ed67b0?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Acf264640-6e86-471b-b534-775515ed67b0",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "LLMs",
-      "agents"
-    ],
-    "posted": "2026-10-09T18:20:31.985Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1B valuation",
-      "Series B"
-    ]
-  },
-  {
     "dedupeKey": "job:c22d7ec5-ed2f-4388-b49c-2cc22003c641",
     "companyId": "company_176d0805b9ffa8beff1b5e4e79574650",
     "company": "Rox",
@@ -1706,105 +1784,6 @@
     ]
   },
   {
-    "dedupeKey": "job:96cc8015-d032-4d6a-8a64-c972007b28a8",
-    "companyId": "company_80fe434ab57dce0ecab0595bb93c895f",
-    "company": "Navan",
-    "companyDomain": "navan.com",
-    "role": "Senior GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/96cc8015-d032-4d6a-8a64-c972007b28a8?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A96cc8015-d032-4d6a-8a64-c972007b28a8",
-    "location": "Austin, TX · New York City, NY",
-    "locations": [
-      "Austin, TX",
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "LLM-powered agents, copilots, or automations",
-      "APIs, webhooks, JSON, authentication, data mapping, and integration troubleshooting",
-      "Salesforce, including data modeling, Flow, permissions, APIs, automation, and production support",
-      "orchestration, automation, enrichment, or AI development platforms",
-      "ZoomInfo, Clay and signal-based workflows, buyer-intent data, enrichment, account prioritization, or opportunity scoring",
-      "development and release tooling for Salesforce and integrated applications"
-    ],
-    "posted": "2026-09-15T20:40:36.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:075f20d0-d8da-4618-b335-8c56aab7e372",
-    "companyId": "company_80fe434ab57dce0ecab0595bb93c895f",
-    "company": "Navan",
-    "companyDomain": "navan.com",
-    "role": "Senior GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/075f20d0-d8da-4618-b335-8c56aab7e372?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A075f20d0-d8da-4618-b335-8c56aab7e372",
-    "location": "Palo Alto, CA +2",
-    "locations": [
-      "Palo Alto, CA",
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "LLM-powered agents, copilots, or automations",
-      "APIs, webhooks, JSON, authentication, data mapping, and integration troubleshooting",
-      "Salesforce, including data modeling, Flow, permissions, APIs, automation, and production support",
-      "orchestration, automation, enrichment, or AI development platforms",
-      "ZoomInfo, Clay and signal-based workflows, buyer-intent data, enrichment, account prioritization, or opportunity scoring",
-      "development and release tooling for Salesforce and integrated applications"
-    ],
-    "posted": "2026-09-15T20:40:35.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:52f73989-d6ba-4e3f-b762-ff7949652cc4",
-    "companyId": "company_80fe434ab57dce0ecab0595bb93c895f",
-    "company": "Navan",
-    "companyDomain": "navan.com",
-    "role": "Senior GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/52f73989-d6ba-4e3f-b762-ff7949652cc4?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A52f73989-d6ba-4e3f-b762-ff7949652cc4",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "LLM-powered agents",
-      "APIs",
-      "webhooks",
-      "JSON",
-      "authentication",
-      "data mapping",
-      "integration troubleshooting",
-      "Salesforce",
-      "Flow",
-      "permissions",
-      "automation",
-      "production support"
-    ],
-    "posted": "2026-09-15T20:40:33.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6.8B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:752fbc8a-385d-4376-ac27-1c05b811e8e5",
     "companyId": "company_a9c62b5867b98ecea371a19e7aa7a647",
     "company": "depthfirst",
@@ -1832,37 +1811,6 @@
     "companyBadges": [
       "$580M valuation",
       "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:878220d1-0748-4ba2-a320-07503e24c809",
-    "companyId": "company_2ecbd801ae1b7cdac91d7c8959b3b2a8",
-    "company": "Forgepoint",
-    "companyDomain": "forgepoint.ai",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/878220d1-0748-4ba2-a320-07503e24c809?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A878220d1-0748-4ba2-a320-07503e24c809",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "TypeScript",
-      "NodeJS",
-      "PostgreSQL",
-      "Clay",
-      "Apollo",
-      "CRM APIs",
-      "AI",
-      "LLM tooling"
-    ],
-    "posted": "2026-09-11T21:00:43.382Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
     ]
   },
   {
@@ -1980,7 +1928,7 @@
     "family": "software_engineering",
     "level": "mid",
     "skills": [],
-    "posted": "2026-11-14T17:30:31.324Z",
+    "posted": "2026-11-24T15:52:40.430Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Digital Media 50",
@@ -2046,6 +1994,31 @@
     "companyBadges": [
       "$1B valuation",
       "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:15399b41-b693-465e-8380-67da1ba277d4",
+    "companyId": "company_6a29e1ab37d644dfc15c1b4813289f3c",
+    "company": "Conduct",
+    "companyDomain": "conduct.ai",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/15399b41-b693-465e-8380-67da1ba277d4?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A15399b41-b693-465e-8380-67da1ba277d4",
+    "location": "London, UK",
+    "locations": [
+      "London, UK"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "go",
+      "AI agents"
+    ],
+    "posted": "2026-12-10T18:05:59.539Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
     ]
   },
   {
@@ -2215,37 +2188,6 @@
     "companyBadges": [
       "$490M valuation"
     ]
-  },
-  {
-    "dedupeKey": "job:62a285d5-6468-48ac-a8c0-8f035a360fbe",
-    "companyId": "company_c2d798e446f32fab6c4ce023c2d8a941",
-    "company": "Pragmatike",
-    "companyDomain": "pragmatike.com",
-    "role": "GTM Engineer (Singapore Time)",
-    "applyUrl": "https://www.landed.jobs/jobs/62a285d5-6468-48ac-a8c0-8f035a360fbe?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A62a285d5-6468-48ac-a8c0-8f035a360fbe",
-    "location": "🌐 Remote (Singapore)",
-    "locations": [
-      "Singapore",
-      "Philippines",
-      "Indonesia",
-      "Australia",
-      "Thailand",
-      "Armenia"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "AI agents",
-      "Python",
-      "TypeScript",
-      "SQL",
-      "LLMs"
-    ],
-    "posted": "2026-11-11T15:23:23.104Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:e5873885-153b-46de-931e-a27f322fee47",
