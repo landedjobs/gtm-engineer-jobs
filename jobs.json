@@ -190,43 +190,6 @@
     ]
   },
   {
-    "dedupeKey": "job:578039d8-ddba-417f-b447-fdddadaa298c",
-    "companyId": "company_203dd412c0f10c21e81c3aca3e7b791a",
-    "company": "1Password",
-    "companyDomain": "1password.com",
-    "role": "Staff GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/578039d8-ddba-417f-b447-fdddadaa298c?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A578039d8-ddba-417f-b447-fdddadaa298c",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "US",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "Structured Query Language (SQL)",
-      "Application Programming Interface (API) integrations",
-      "automation across Software as a Service (SaaS) tools",
-      "AI to business workflows",
-      "Clay",
-      "Apollo",
-      "ZoomInfo",
-      "Clearbit",
-      "6sense",
-      "Demandbase",
-      "LeadIQ"
-    ],
-    "posted": "2026-11-12T19:16:00.755Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$6.8B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:479b3436-6d6a-482a-b0bb-6afaa176f77f",
     "companyId": "company_80fe434ab57dce0ecab0595bb93c895f",
     "company": "Navan",
@@ -444,12 +407,13 @@
     "companyDomain": "planhat.com",
     "role": "GTM Engineer, Field Engineering | Americas",
     "applyUrl": "https://www.landed.jobs/jobs/301deac9-94cc-499c-9393-3e4511c91fb4?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A301deac9-94cc-499c-9393-3e4511c91fb4",
-    "location": "Boston, MA +5",
+    "location": "Boston, MA +6",
     "locations": [
       "Boston, MA",
       "Los Angeles, CA",
       "New York City, NY",
       "Toronto, Canada",
+      "St. Louis, MO",
       "Atlanta, GA",
       "Indianapolis, IN"
     ],
@@ -630,6 +594,43 @@
     ]
   },
   {
+    "dedupeKey": "job:578039d8-ddba-417f-b447-fdddadaa298c",
+    "companyId": "company_203dd412c0f10c21e81c3aca3e7b791a",
+    "company": "1Password",
+    "companyDomain": "1password.com",
+    "role": "Staff GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/578039d8-ddba-417f-b447-fdddadaa298c?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A578039d8-ddba-417f-b447-fdddadaa298c",
+    "location": "🌐 Remote (US, Canada)",
+    "locations": [
+      "US",
+      "Canada"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "Structured Query Language (SQL)",
+      "Application Programming Interface (API) integrations",
+      "automation across Software as a Service (SaaS) tools",
+      "AI to business workflows",
+      "Clay",
+      "Apollo",
+      "ZoomInfo",
+      "Clearbit",
+      "6sense",
+      "Demandbase",
+      "LeadIQ"
+    ],
+    "posted": "2026-11-12T19:16:00.755Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$6.8B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:a4709641-7ec7-4af0-83c3-c3e0f6cc9c00",
     "companyId": "company_9269ce0462b0518683d37ee03cfd4189",
     "company": "SPS Commerce",
@@ -775,35 +776,6 @@
     "companyTier": "C",
     "companyBadges": [
       "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:923f1b38-0cad-4bf0-a3ca-d46c40e0a8e3",
-    "companyId": "company_c06edf0d69882798c8f632f10609484d",
-    "company": "Cresta",
-    "companyDomain": "cresta.com",
-    "role": "AI Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/923f1b38-0cad-4bf0-a3ca-d46c40e0a8e3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A923f1b38-0cad-4bf0-a3ca-d46c40e0a8e3",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "AI agents",
-      "go",
-      "SEO",
-      "LLMs",
-      "prompt engineering"
-    ],
-    "posted": "2026-11-06T23:17:56.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp EdTech 50",
-      "$1.6B valuation"
     ]
   },
   {
@@ -1392,35 +1364,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:669f3a78-7de2-428d-973e-db99714dab26",
-    "companyId": "company_c06edf0d69882798c8f632f10609484d",
-    "company": "Cresta",
-    "companyDomain": "cresta.com",
-    "role": "Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/669f3a78-7de2-428d-973e-db99714dab26?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A669f3a78-7de2-428d-973e-db99714dab26",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Webflow",
-      "large language models (LLMs)",
-      "prompt engineering",
-      "Technical SEO",
-      "AEO"
-    ],
-    "posted": "2026-10-12T17:20:44.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp EdTech 50",
-      "$1.6B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:c22d7ec5-ed2f-4388-b49c-2cc22003c641",
     "companyId": "company_176d0805b9ffa8beff1b5e4e79574650",
     "company": "Rox",
@@ -1641,6 +1584,30 @@
     ]
   },
   {
+    "dedupeKey": "job:074c73eb-35b3-4fb1-aa04-c5134cf2df5f",
+    "companyId": "company_e2d1322837c7ecbae9f61bc2be7b9a86",
+    "company": "Daptic (formerly DiploAI)",
+    "companyDomain": "daptic.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/074c73eb-35b3-4fb1-aa04-c5134cf2df5f?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A074c73eb-35b3-4fb1-aa04-c5134cf2df5f",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "go",
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-10-01T06:36:55.671Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:7a5a4201-48f6-4a1f-9642-1e96d1d50335",
     "companyId": "company_c6c3be2673e66b3b94f9520e77db9de1",
     "company": "Zip",
@@ -1703,6 +1670,41 @@
     "companyTier": "C",
     "companyBadges": [
       "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:8f7761b1-0d3f-4106-88cb-fd9867c3abca",
+    "companyId": "company_54fa32e30508136031070007f42317d0",
+    "company": "SentinelOne",
+    "companyDomain": "sentinelone.com",
+    "role": "Sr. GTM Engineer, Inbound",
+    "applyUrl": "https://www.landed.jobs/jobs/8f7761b1-0d3f-4106-88cb-fd9867c3abca?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A8f7761b1-0d3f-4106-88cb-fd9867c3abca",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "chat agents",
+      "form-follow-up agents",
+      "lead-qualification agents",
+      "prompt architecture",
+      "agent frameworks",
+      "orchestration platforms",
+      "n8n",
+      "Make",
+      "API/MCP integrations",
+      "evaluation frameworks for AI systems"
+    ],
+    "posted": "2026-09-18T18:28:22.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$6.5B valuation",
+      "Public"
     ]
   },
   {
