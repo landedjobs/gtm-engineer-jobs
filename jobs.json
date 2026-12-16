@@ -369,6 +369,35 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:f5a20dd6-f68a-44da-8490-99caa1083bb9",
+    "companyId": "company_882f1ce94b197169fd13415732b50e68",
+    "company": "Wander",
+    "companyDomain": "wander.com",
+    "role": "Associate GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/f5a20dd6-f68a-44da-8490-99caa1083bb9?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Af5a20dd6-f68a-44da-8490-99caa1083bb9",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "go",
+      "SEO",
+      "TypeScript",
+      "SQL",
+      "BigQuery",
+      "HubSpot"
+    ],
+    "posted": "2026-12-03T03:22:36.906Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series B"
+    ]
+  },
+  {
     "dedupeKey": "job:c8eb4cfa-bb43-4c48-8677-0a9d42f5eb4b",
     "companyId": "company_abd408c61e6b48354d88191e922519ec",
     "company": "Just Appraised",
@@ -1786,36 +1815,6 @@
     ]
   },
   {
-    "dedupeKey": "job:752fbc8a-385d-4376-ac27-1c05b811e8e5",
-    "companyId": "company_a9c62b5867b98ecea371a19e7aa7a647",
-    "company": "depthfirst",
-    "companyDomain": "depthfirst.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/752fbc8a-385d-4376-ac27-1c05b811e8e5?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A752fbc8a-385d-4376-ac27-1c05b811e8e5",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "data pipelines",
-      "integrations",
-      "internal tools",
-      "automations",
-      "data warehouses",
-      "modern analytics infrastructure"
-    ],
-    "posted": "2026-09-15T18:52:51.583Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$580M valuation",
-      "Series B"
-    ]
-  },
-  {
     "dedupeKey": "job:7e7fa72b-9b5e-4ce7-b67c-6927a439613b",
     "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
     "company": "Tailscale",
@@ -1999,6 +1998,64 @@
     ]
   },
   {
+    "dedupeKey": "job:cc18ada3-46f0-4813-adc6-c8d529052fe3",
+    "companyId": "company_1f59d6ecd81b7345f9cb0f55a1e7119c",
+    "company": "Techland",
+    "companyDomain": "techland.net",
+    "role": "Web & Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/cc18ada3-46f0-4813-adc6-c8d529052fe3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Acc18ada3-46f0-4813-adc6-c8d529052fe3",
+    "location": "Warsaw, Poland",
+    "locations": [
+      "Warsaw, Poland"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "LLMs",
+      "SEO",
+      "GraphQL",
+      "CI/CD"
+    ],
+    "posted": "2026-12-14T13:47:47.006Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f3fa14ff-a033-4bd8-9033-fd43f3d1533a",
+    "companyId": "company_1f59d6ecd81b7345f9cb0f55a1e7119c",
+    "company": "Techland",
+    "companyDomain": "techland.net",
+    "role": "Web & Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/f3fa14ff-a033-4bd8-9033-fd43f3d1533a?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Af3fa14ff-a033-4bd8-9033-fd43f3d1533a",
+    "location": "Wrocław, Poland",
+    "locations": [
+      "Wrocław, Poland"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "LLMs",
+      "SEO",
+      "GraphQL",
+      "CI/CD"
+    ],
+    "posted": "2026-12-14T13:44:54.797Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:15399b41-b693-465e-8380-67da1ba277d4",
     "companyId": "company_6a29e1ab37d644dfc15c1b4813289f3c",
     "company": "Conduct",
@@ -2160,6 +2217,30 @@
     "companyTier": "C",
     "companyBadges": [
       "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:658771fa-8332-4390-b334-986287f614f6",
+    "companyId": "company_924bddf77d546eb9dd4f2bbd6b156f41",
+    "company": "Neko Health",
+    "companyDomain": "nekohealth.com",
+    "role": "Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/658771fa-8332-4390-b334-986287f614f6?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A658771fa-8332-4390-b334-986287f614f6",
+    "location": "London, UK · Stockholm, Sweden",
+    "locations": [
+      "London, UK",
+      "Stockholm, Sweden"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-13T10:23:04.429Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$7B valuation"
     ]
   },
   {
@@ -2644,67 +2725,6 @@
       "paid acquisition"
     ],
     "posted": "2026-09-18T04:17:30.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:fe46a6f4-ab19-4f48-a1de-03ba18c9219e",
-    "companyId": "company_54ac06a0a74d8ae31a5e896e50b9de44",
-    "company": "Peec AI",
-    "companyDomain": "peec.ai",
-    "role": "Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/fe46a6f4-ab19-4f48-a1de-03ba18c9219e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Afe46a6f4-ab19-4f48-a1de-03ba18c9219e",
-    "location": "Berlin, Germany",
-    "locations": [
-      "Berlin, Germany"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "React",
-      "TypeScript",
-      "Node.js",
-      "Next.js",
-      "SQL",
-      "Claude Code",
-      "Cursor",
-      "Statsig",
-      "GrowthBook",
-      "PostHog"
-    ],
-    "posted": "2026-09-16T16:46:44.523Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:864f28de-799d-4b64-8ce9-b2a65a90d379",
-    "companyId": "company_5f3c7d118ab92784657b8dfc2c1d5a88",
-    "company": "Granola",
-    "companyDomain": "granola.so",
-    "role": "Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/864f28de-799d-4b64-8ce9-b2a65a90d379?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A864f28de-799d-4b64-8ce9-b2a65a90d379",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "TypeScript",
-      "React",
-      "Node.js",
-      "product analytics tools",
-      "A/B testing infrastructure"
-    ],
-    "posted": "2026-09-15T14:44:17.079Z",
     "companyTier": "B",
     "companyBadges": [
       "Series C"
