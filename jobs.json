@@ -299,6 +299,34 @@
     ]
   },
   {
+    "dedupeKey": "job:e25ae979-a4ae-4a24-bc06-9f628e11206c",
+    "companyId": "company_aee815176403ec258e04ec675d58556e",
+    "company": "Builder Prime",
+    "companyDomain": "builderprime.com",
+    "role": "AI GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/e25ae979-a4ae-4a24-bc06-9f628e11206c?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ae25ae979-a4ae-4a24-bc06-9f628e11206c",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "go",
+      "agentic workflows",
+      "LLM",
+      "HubSpot",
+      "SEO"
+    ],
+    "posted": "2026-12-15T19:42:19.310Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series B"
+    ]
+  },
+  {
     "dedupeKey": "job:08cebab3-294f-4db4-9d80-0d87a1269818",
     "companyId": "company_2ecbd801ae1b7cdac91d7c8959b3b2a8",
     "company": "Forgepoint",
@@ -984,32 +1012,6 @@
       "YC S24",
       "Seed"
     ]
-  },
-  {
-    "dedupeKey": "job:0a84301a-90a9-4321-9be1-3424fc2d5adc",
-    "companyId": "company_b3b79145d3d6b8593479d98eea19949b",
-    "company": "JustPark",
-    "companyDomain": "justpark.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/0a84301a-90a9-4321-9be1-3424fc2d5adc?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A0a84301a-90a9-4321-9be1-3424fc2d5adc",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "agentic workflows",
-      "Salesforce",
-      "LLMs",
-      "prompting",
-      "marketing automation"
-    ],
-    "posted": "2026-11-03T00:00:00.000Z",
-    "companyTier": "C",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:5c776b9c-7954-41c0-897c-d601bd511efd",
@@ -1702,119 +1704,6 @@
     ]
   },
   {
-    "dedupeKey": "job:8f7761b1-0d3f-4106-88cb-fd9867c3abca",
-    "companyId": "company_54fa32e30508136031070007f42317d0",
-    "company": "SentinelOne",
-    "companyDomain": "sentinelone.com",
-    "role": "Sr. GTM Engineer, Inbound",
-    "applyUrl": "https://www.landed.jobs/jobs/8f7761b1-0d3f-4106-88cb-fd9867c3abca?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A8f7761b1-0d3f-4106-88cb-fd9867c3abca",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "AI agents",
-      "chat agents",
-      "form-follow-up agents",
-      "lead-qualification agents",
-      "prompt architecture",
-      "agent frameworks",
-      "orchestration platforms",
-      "n8n",
-      "Make",
-      "API/MCP integrations",
-      "evaluation frameworks for AI systems"
-    ],
-    "posted": "2026-09-18T18:28:22.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:e1d7f908-1797-480c-9e9e-575ce1782831",
-    "companyId": "company_406e12e192c40eb7bce3deed88852076",
-    "company": "Clara",
-    "companyDomain": "askclara.com",
-    "role": "Founding full-stack growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/e1d7f908-1797-480c-9e9e-575ce1782831?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ae1d7f908-1797-480c-9e9e-575ce1782831",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-09-18T06:48:43.123Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "YC P26",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:579eed77-215e-4ae5-a753-473d35e91209",
-    "companyId": "company_bb9eb55c1b60c3882b14d8e3c4cb8cc8",
-    "company": "Fictiv",
-    "companyDomain": "fictiv.com",
-    "role": "Senior AI Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/579eed77-215e-4ae5-a753-473d35e91209?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A579eed77-215e-4ae5-a753-473d35e91209",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-09-17T12:13:41.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:f9456696-5d03-47aa-8669-a3a24733291b",
-    "companyId": "company_6d0427d545a29d697b443c87ee7065f0",
-    "company": "Weave",
-    "companyDomain": "weaveos.com",
-    "role": "Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/f9456696-5d03-47aa-8669-a3a24733291b?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Af9456696-5d03-47aa-8669-a3a24733291b",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "SQL",
-      "product analytics",
-      "React",
-      "TypeScript",
-      "Go",
-      "Python",
-      "A/B testing",
-      "feature-flag",
-      "event-tracking",
-      "CRM sync"
-    ],
-    "posted": "2026-09-17T06:38:57.149Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "YC W25"
-    ]
-  },
-  {
     "dedupeKey": "job:7e7fa72b-9b5e-4ce7-b67c-6927a439613b",
     "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
     "company": "Tailscale",
@@ -1937,6 +1826,32 @@
     ]
   },
   {
+    "dedupeKey": "job:1f2e182b-c013-4f3b-a34d-49d66bc0fdef",
+    "companyId": "company_c1c0e2052cfbf20e52006fd9ad0e5329",
+    "company": "Blackbaud",
+    "companyDomain": "blackbaud.com",
+    "role": "GTM Engineer, Principal",
+    "applyUrl": "https://www.landed.jobs/jobs/1f2e182b-c013-4f3b-a34d-49d66bc0fdef?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A1f2e182b-c013-4f3b-a34d-49d66bc0fdef",
+    "location": "Hyderabad, India",
+    "locations": [
+      "Hyderabad, India"
+    ],
+    "remote": "",
+    "region": "india",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [
+      "LLM",
+      "AI agents"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$2B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:6df86876-b697-4fa1-9bf7-9fe95d091d07",
     "companyId": "company_0a8ab8260dd09483a3c8d681a37bfa78",
     "company": "Papaya Global",
@@ -1995,6 +1910,57 @@
     "companyBadges": [
       "$1B valuation",
       "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:2f31410b-1ab8-4f95-bd78-62f48550a24a",
+    "companyId": "company_f2356818a4181fa7a058283de8037a39",
+    "company": "MASV",
+    "companyDomain": "massive.io",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/2f31410b-1ab8-4f95-bd78-62f48550a24a?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2f31410b-1ab8-4f95-bd78-62f48550a24a",
+    "location": "🌐 Remote (Canada)",
+    "locations": [],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Go",
+      "LLM",
+      "HubSpot",
+      "RAG",
+      "prompt engineering"
+    ],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:e7334f98-af2b-4ce8-aaff-674d5b21f29f",
+    "companyId": "company_b6302f61815eefd30ebbf2e6e91e6d00",
+    "company": "goDutch",
+    "companyDomain": "godutchpay.in",
+    "role": "Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/e7334f98-af2b-4ce8-aaff-674d5b21f29f?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ae7334f98-af2b-4ce8-aaff-674d5b21f29f",
+    "location": "Amsterdam, Netherlands",
+    "locations": [
+      "Amsterdam, Netherlands"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "A/B testing",
+      "Python",
+      "TypeScript",
+      "SQL"
+    ],
+    "posted": "2026-12-15T15:28:20.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Seed"
     ]
   },
   {
@@ -2126,28 +2092,6 @@
     "companyBadges": [
       "Series D"
     ]
-  },
-  {
-    "dedupeKey": "job:1652568a-e7e5-40d6-8ae0-dd971c689ea2",
-    "companyId": "company_366289432b214eda008bcda0b040e42d",
-    "company": "Reo.Dev",
-    "companyDomain": "reo.dev",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/1652568a-e7e5-40d6-8ae0-dd971c689ea2?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A1652568a-e7e5-40d6-8ae0-dd971c689ea2",
-    "location": "Bengaluru, India",
-    "locations": [
-      "Bengaluru, India"
-    ],
-    "remote": "",
-    "region": "india",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "marketing automation"
-    ],
-    "posted": "2026-11-25T03:24:34.950Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:d8b64519-0a8f-471f-a625-67ede2f33daa",
@@ -2293,41 +2237,6 @@
     "companyTier": "C",
     "companyBadges": [
       "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:15cd38f7-cbf8-495b-a467-2ca5df67024e",
-    "companyId": "company_f034ceb76777e31b6a6656a3763e9f60",
-    "company": "Showpad",
-    "companyDomain": "showpad.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/15cd38f7-cbf8-495b-a467-2ca5df67024e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A15cd38f7-cbf8-495b-a467-2ca5df67024e",
-    "location": "Pune, India",
-    "locations": [
-      "Pune, India"
-    ],
-    "remote": "",
-    "region": "india",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "REST APIs",
-      "AWS",
-      "AWS Lambda",
-      "AWS Step Functions",
-      "Amazon EventBridge",
-      "Amazon Bedrock",
-      "Zapier",
-      "n8n",
-      "Workato",
-      "Make",
-      "Tray.io",
-      "MCP"
-    ],
-    "posted": "2026-10-23T23:45:18.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series D"
     ]
   },
   {
@@ -2497,35 +2406,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:dd5b3a2a-e5ec-4319-ad0c-a39a1609f7cf",
-    "companyId": "company_0887742e106d3dcc001a21b082b0f657",
-    "company": "Plentific",
-    "companyDomain": "plentific.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/dd5b3a2a-e5ec-4319-ad0c-a39a1609f7cf?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Add5b3a2a-e5ec-4319-ad0c-a39a1609f7cf",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "Claude Cowork",
-      "Claude Code",
-      "Salesforce",
-      "Salesloft",
-      "N8N",
-      "Clay"
-    ],
-    "posted": "2026-10-21T07:45:30.050Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series C"
-    ]
-  },
-  {
     "dedupeKey": "job:ede45e9a-618e-4c2f-9fcf-f3a6c4e10a8b",
     "companyId": "company_d340341324e8c8c1440d1e11cd22d93b",
     "company": "Plotline",
@@ -2657,77 +2537,6 @@
     "companyTier": "C",
     "companyBadges": [
       "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:91bba26b-4bfb-4634-b731-014e82abbe30",
-    "companyId": "company_b30291c40271716ed0def1ca4ceb4c9d",
-    "company": "Coverage Cat",
-    "companyDomain": "coveragecat.com",
-    "role": "[PAUSED] Growth Engineer (Contract)",
-    "applyUrl": "https://www.landed.jobs/jobs/91bba26b-4bfb-4634-b731-014e82abbe30?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A91bba26b-4bfb-4634-b731-014e82abbe30",
-    "location": "🌐 Remote",
-    "locations": [],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Growth design"
-    ],
-    "posted": "2026-09-18T06:36:30.804Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S22",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:2f03c9da-cc97-4f69-aac2-afab30c71d28",
-    "companyId": "company_e7346f332eed44850989cb005acbb032",
-    "company": "Brickanta",
-    "companyDomain": "brickanta.com",
-    "role": "GTM Engineer - build the bridge between product and revenue",
-    "applyUrl": "https://www.landed.jobs/jobs/2f03c9da-cc97-4f69-aac2-afab30c71d28?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2f03c9da-cc97-4f69-aac2-afab30c71d28",
-    "location": "Stockholm, Sweden",
-    "locations": [
-      "Stockholm, Sweden"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-09-18T06:22:21.453Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC F25",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:436ab43e-ea96-4fe7-899a-5181e6ee9860",
-    "companyId": "company_3ec409fe96c6217fe1dede7935af5987",
-    "company": "Future",
-    "companyDomain": "future.co",
-    "role": "Full-Stack Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/436ab43e-ea96-4fe7-899a-5181e6ee9860?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A436ab43e-ea96-4fe7-899a-5181e6ee9860",
-    "location": "🌐 Remote",
-    "locations": [
-      "Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "SEO",
-      "paid acquisition"
-    ],
-    "posted": "2026-09-18T04:17:30.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Series C"
     ]
   }
 ]
