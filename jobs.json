@@ -1,5 +1,31 @@
 [
   {
+    "dedupeKey": "job:0ca7cb8c-f47f-4872-9173-6a752cfaec07",
+    "companyId": "company_42a8f1d1188c17e31fe4eb6100983cc5",
+    "company": "Modal",
+    "companyDomain": "modal.com",
+    "role": "GTM Engineer - AE Velocity",
+    "applyUrl": "https://www.landed.jobs/jobs/0ca7cb8c-f47f-4872-9173-6a752cfaec07?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A0ca7cb8c-f47f-4872-9173-6a752cfaec07",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "LLMs"
+    ],
+    "posted": "2026-12-18T21:58:05.272Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$4.7B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:1429e9a8-6fd9-4df2-9942-d2bc93aeb0d3",
     "companyId": "company_ac06729de80abd9101cbd828a666728f",
     "company": "Drata",
@@ -190,6 +216,35 @@
     ]
   },
   {
+    "dedupeKey": "job:9ebfe735-14b8-4653-8141-cdeb10d83b0f",
+    "companyId": "company_8449deaf698f084ef9e527b134e4765d",
+    "company": "Vega",
+    "companyDomain": "vega.io",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/9ebfe735-14b8-4653-8141-cdeb10d83b0f?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A9ebfe735-14b8-4653-8141-cdeb10d83b0f",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "go",
+      "marketing automation",
+      "Salesforce",
+      "HubSpot",
+      "large language models"
+    ],
+    "posted": "2026-12-18T22:01:16.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$700M valuation",
+      "Series B"
+    ]
+  },
+  {
     "dedupeKey": "job:479b3436-6d6a-482a-b0bb-6afaa176f77f",
     "companyId": "company_80fe434ab57dce0ecab0595bb93c895f",
     "company": "Navan",
@@ -296,34 +351,6 @@
     "companyTier": "B",
     "companyBadges": [
       "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:e25ae979-a4ae-4a24-bc06-9f628e11206c",
-    "companyId": "company_aee815176403ec258e04ec675d58556e",
-    "company": "Builder Prime",
-    "companyDomain": "builderprime.com",
-    "role": "AI GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/e25ae979-a4ae-4a24-bc06-9f628e11206c?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ae25ae979-a4ae-4a24-bc06-9f628e11206c",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "go",
-      "agentic workflows",
-      "LLM",
-      "HubSpot",
-      "SEO"
-    ],
-    "posted": "2026-12-15T19:42:19.310Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
     ]
   },
   {
@@ -1882,35 +1909,62 @@
     ]
   },
   {
-    "dedupeKey": "job:4ecf6a27-94c5-477a-91bc-e6c352f39b5e",
-    "companyId": "company_c8b69a3191bb7a0b87103abc7f622c67",
-    "company": "Aircall",
-    "companyDomain": "aircall.io",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/4ecf6a27-94c5-477a-91bc-e6c352f39b5e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A4ecf6a27-94c5-477a-91bc-e6c352f39b5e",
-    "location": "London, UK",
+    "dedupeKey": "job:55364528-249e-43c7-a639-0731f06b62ef",
+    "companyId": "company_1f59d6ecd81b7345f9cb0f55a1e7119c",
+    "company": "Techland",
+    "companyDomain": "techland.net",
+    "role": "Web & Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/55364528-249e-43c7-a639-0731f06b62ef?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A55364528-249e-43c7-a639-0731f06b62ef",
+    "location": "Warsaw, Poland",
     "locations": [
-      "London, UK"
+      "Warsaw, Poland"
     ],
-    "remote": "",
+    "remote": "hybrid",
     "region": "world",
-    "family": "ai_machine_learning",
-    "level": "mid",
+    "family": "software_engineering",
+    "level": "senior",
     "skills": [
-      "LLM",
-      "go",
-      "AI agents",
-      "Salesforce",
-      "Python",
+      "TypeScript",
       "JavaScript",
-      "HubSpot"
+      "React",
+      "Next.js",
+      "LLMs",
+      "SEO",
+      "GraphQL",
+      "CI/CD"
     ],
-    "posted": "2026-11-19T19:30:20.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1B valuation",
-      "Series D"
-    ]
+    "posted": "2026-12-17T11:58:14.560Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:bcd8889d-2bc9-4286-8b7f-d0cf1a1d1cd2",
+    "companyId": "company_1f59d6ecd81b7345f9cb0f55a1e7119c",
+    "company": "Techland",
+    "companyDomain": "techland.net",
+    "role": "Web & Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/bcd8889d-2bc9-4286-8b7f-d0cf1a1d1cd2?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Abcd8889d-2bc9-4286-8b7f-d0cf1a1d1cd2",
+    "location": "Wrocław, Poland",
+    "locations": [
+      "Wrocław, Poland"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "LLMs",
+      "SEO",
+      "GraphQL",
+      "CI/CD"
+    ],
+    "posted": "2026-12-17T11:52:12.525Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:2f31410b-1ab8-4f95-bd78-62f48550a24a",
@@ -1962,64 +2016,6 @@
     "companyBadges": [
       "Seed"
     ]
-  },
-  {
-    "dedupeKey": "job:cc18ada3-46f0-4813-adc6-c8d529052fe3",
-    "companyId": "company_1f59d6ecd81b7345f9cb0f55a1e7119c",
-    "company": "Techland",
-    "companyDomain": "techland.net",
-    "role": "Web & Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/cc18ada3-46f0-4813-adc6-c8d529052fe3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Acc18ada3-46f0-4813-adc6-c8d529052fe3",
-    "location": "Warsaw, Poland",
-    "locations": [
-      "Warsaw, Poland"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "TypeScript",
-      "JavaScript",
-      "React",
-      "Next.js",
-      "LLMs",
-      "SEO",
-      "GraphQL",
-      "CI/CD"
-    ],
-    "posted": "2026-12-14T13:47:47.006Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f3fa14ff-a033-4bd8-9033-fd43f3d1533a",
-    "companyId": "company_1f59d6ecd81b7345f9cb0f55a1e7119c",
-    "company": "Techland",
-    "companyDomain": "techland.net",
-    "role": "Web & Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/f3fa14ff-a033-4bd8-9033-fd43f3d1533a?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Af3fa14ff-a033-4bd8-9033-fd43f3d1533a",
-    "location": "Wrocław, Poland",
-    "locations": [
-      "Wrocław, Poland"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "TypeScript",
-      "JavaScript",
-      "React",
-      "Next.js",
-      "LLMs",
-      "SEO",
-      "GraphQL",
-      "CI/CD"
-    ],
-    "posted": "2026-12-14T13:44:54.797Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:15399b41-b693-465e-8380-67da1ba277d4",
@@ -2161,6 +2157,67 @@
     "companyTier": "C",
     "companyBadges": [
       "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:4ecf6a27-94c5-477a-91bc-e6c352f39b5e",
+    "companyId": "company_c8b69a3191bb7a0b87103abc7f622c67",
+    "company": "Aircall",
+    "companyDomain": "aircall.io",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/4ecf6a27-94c5-477a-91bc-e6c352f39b5e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A4ecf6a27-94c5-477a-91bc-e6c352f39b5e",
+    "location": "London, UK",
+    "locations": [
+      "London, UK"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "ai_machine_learning",
+    "level": "mid",
+    "skills": [
+      "LLM",
+      "go",
+      "AI agents",
+      "Salesforce",
+      "Python",
+      "JavaScript",
+      "HubSpot"
+    ],
+    "posted": "2026-11-19T19:30:20.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1B valuation",
+      "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:05e12108-9d73-4f5c-956d-0b5e8bcd6163",
+    "companyId": "company_b6302f61815eefd30ebbf2e6e91e6d00",
+    "company": "goDutch",
+    "companyDomain": "godutchpay.in",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/05e12108-9d73-4f5c-956d-0b5e8bcd6163?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A05e12108-9d73-4f5c-956d-0b5e8bcd6163",
+    "location": "Amsterdam, Netherlands",
+    "locations": [
+      "Amsterdam, Netherlands"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "AI agents",
+      "go",
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "LLMs"
+    ],
+    "posted": "2026-11-17T12:18:28.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Seed"
     ]
   },
   {
@@ -2344,41 +2401,6 @@
     "companyBadges": [
       "$710M valuation",
       "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:2c0b2cd8-0160-4097-ab3d-77c0df545598",
-    "companyId": "company_aa39313ed8c740f5cbeb50105d746200",
-    "company": "Multiverse",
-    "companyDomain": "playmultiverse.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/2c0b2cd8-0160-4097-ab3d-77c0df545598?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2c0b2cd8-0160-4097-ab3d-77c0df545598",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "RevOps",
-      "GTM Systems",
-      "Sales Operations",
-      "MEDDPICC",
-      "LLMs",
-      "agentic workflows",
-      "prompt design",
-      "Salesforce",
-      "Gong",
-      "LeanData",
-      "Zapier",
-      "Snowflake"
-    ],
-    "posted": "2026-10-21T15:16:26.388Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Series D"
     ]
   },
   {
