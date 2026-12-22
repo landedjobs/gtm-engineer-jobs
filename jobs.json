@@ -975,72 +975,6 @@
     ]
   },
   {
-    "dedupeKey": "job:75cf773e-efe4-47ed-b31d-5771b8c3ac10",
-    "companyId": "company_568c1b71fbb15c1033a1b0269eaf0028",
-    "company": "Productboard",
-    "companyDomain": "productboard.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/75cf773e-efe4-47ed-b31d-5771b8c3ac10?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A75cf773e-efe4-47ed-b31d-5771b8c3ac10",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "AI tools",
-      "Clay",
-      "Piper/Qualified",
-      "Gong",
-      "Salesforce Agentforce",
-      "Zapier",
-      "Workato",
-      "n8n",
-      "Python",
-      "SQL",
-      "REST",
-      "AWS"
-    ],
-    "posted": "2026-11-03T20:01:48.231Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.7B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:da2186f6-6cf2-429c-b033-acc60daf84c5",
-    "companyId": "company_43c90a997315894791a6705b48a10f89",
-    "company": "Poka Labs",
-    "companyDomain": "pokalabs.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/da2186f6-6cf2-429c-b033-acc60daf84c5?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ada2186f6-6cf2-429c-b033-acc60daf84c5",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Canada",
-      "Québec, Canada",
-      "Montréal, Canada",
-      "Arizona, AZ"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "LLMs and AI agents in production",
-      "GTM tools such as HubSpot, Clay, Gong or 6sense",
-      "automation platforms such as Zapier, Make, n8n or Workato"
-    ],
-    "posted": "2026-11-03T16:12:28.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S24",
-      "Seed"
-    ]
-  },
-  {
     "dedupeKey": "job:5c776b9c-7954-41c0-897c-d601bd511efd",
     "companyId": "company_f2852b13da302443d751f5c6c4a9ca9e",
     "company": "Nash",
@@ -1126,41 +1060,6 @@
       "$1.1B valuation",
       "Series D"
     ]
-  },
-  {
-    "dedupeKey": "job:53cbb5e5-9591-4ba4-8a13-77c8e151fbce",
-    "companyId": "company_94c1785e68a1c650af79106495b2cf0d",
-    "company": "Vmware Workspace One",
-    "companyDomain": "omnissa.com",
-    "role": "Founding GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/53cbb5e5-9591-4ba4-8a13-77c8e151fbce?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A53cbb5e5-9591-4ba4-8a13-77c8e151fbce",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Georgia",
-      "New York City, NY",
-      "North Carolina, NC",
-      "Washington, D.C., DC",
-      "Washington, WA",
-      "California, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Clay",
-      "Salesforce",
-      "HubSpot",
-      "Marketo",
-      "LLMs",
-      "prompt design",
-      "output validation",
-      "AI tools",
-      "MCPs"
-    ],
-    "posted": "2026-10-28T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:d924d05b-402c-461b-a24e-436b0510e018",
@@ -1395,30 +1294,6 @@
     ],
     "posted": "2026-10-15T03:08:44.434Z",
     "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:427374e2-eda5-4d30-ab4e-9ed85b508f71",
-    "companyId": "company_7656fc7e16656344cfe74474e25b125b",
-    "company": "OpenGov Inc.",
-    "companyDomain": "opengov.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/427374e2-eda5-4d30-ab4e-9ed85b508f71?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A427374e2-eda5-4d30-ab4e-9ed85b508f71",
-    "location": "Chicago, IL",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "tool use",
-      "context engineering",
-      "evaluation frameworks"
-    ],
-    "posted": "2026-10-13T20:12:09.949Z",
-    "companyTier": "C",
     "companyBadges": []
   },
   {
@@ -1699,38 +1574,6 @@
     ]
   },
   {
-    "dedupeKey": "job:791ccd6c-2698-4707-b36d-f273410c9c2e",
-    "companyId": "company_2bf61824f7a22498b47ccbea64b5c93b",
-    "company": "Pika",
-    "companyDomain": "pika.art",
-    "role": "Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/791ccd6c-2698-4707-b36d-f273410c9c2e?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A791ccd6c-2698-4707-b36d-f273410c9c2e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "A/B testing",
-      "data analysis",
-      "experimentation frameworks",
-      "generative AI",
-      "creative tools",
-      "social platforms",
-      "Open source",
-      "hackathon",
-      "growth hacking"
-    ],
-    "posted": "2026-09-22T21:52:33.932Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
     "dedupeKey": "job:7e7fa72b-9b5e-4ce7-b67c-6927a439613b",
     "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
     "company": "Tailscale",
@@ -1853,6 +1696,36 @@
     ]
   },
   {
+    "dedupeKey": "job:6df86876-b697-4fa1-9bf7-9fe95d091d07",
+    "companyId": "company_0a8ab8260dd09483a3c8d681a37bfa78",
+    "company": "Papaya Global",
+    "companyDomain": "papayaglobal.com",
+    "role": "AI GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/6df86876-b697-4fa1-9bf7-9fe95d091d07?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A6df86876-b697-4fa1-9bf7-9fe95d091d07",
+    "location": "London, UK",
+    "locations": [
+      "London, UK"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "LLM",
+      "observability",
+      "AI agents",
+      "REST APIs",
+      "Python",
+      "JavaScript"
+    ],
+    "posted": "2026-12-20T21:22:21.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.7B valuation",
+      "Series D"
+    ]
+  },
+  {
     "dedupeKey": "job:1f2e182b-c013-4f3b-a34d-49d66bc0fdef",
     "companyId": "company_c1c0e2052cfbf20e52006fd9ad0e5329",
     "company": "Blackbaud",
@@ -1876,36 +1749,6 @@
     "companyBadges": [
       "$2B valuation",
       "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:6df86876-b697-4fa1-9bf7-9fe95d091d07",
-    "companyId": "company_0a8ab8260dd09483a3c8d681a37bfa78",
-    "company": "Papaya Global",
-    "companyDomain": "papayaglobal.com",
-    "role": "AI GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/6df86876-b697-4fa1-9bf7-9fe95d091d07?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A6df86876-b697-4fa1-9bf7-9fe95d091d07",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "LLM",
-      "observability",
-      "AI agents",
-      "REST APIs",
-      "Python",
-      "JavaScript"
-    ],
-    "posted": "2026-12-08T00:56:59.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.7B valuation",
-      "Series D"
     ]
   },
   {
@@ -1989,6 +1832,36 @@
     "posted": "2026-12-16T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:54c92eee-0d40-406b-a2e1-e348328eb396",
+    "companyId": "company_b43cc25dc4e2150ce79d9c93e626bc4e",
+    "company": "AssessFirst",
+    "companyDomain": "assessfirst.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/54c92eee-0d40-406b-a2e1-e348328eb396?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A54c92eee-0d40-406b-a2e1-e348328eb396",
+    "location": "🌐 Remote (France)",
+    "locations": [
+      "Paris, France"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "Autonomy",
+      "Continuous improvement",
+      "Sales prospecting",
+      "Campaign management",
+      "Performance management",
+      "Automation tools",
+      "Operational efficiency"
+    ],
+    "posted": "2026-12-15T17:49:29.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Seed"
+    ]
   },
   {
     "dedupeKey": "job:e7334f98-af2b-4ce8-aaff-674d5b21f29f",
@@ -2533,32 +2406,6 @@
     "companyBadges": [
       "TrueUp AI 50",
       "$13.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:b86553a3-45fe-4777-9608-f75e9a6672db",
-    "companyId": "company_8fab8e29021227ce31f40df5f2d59f93",
-    "company": "Speechmatics",
-    "companyDomain": "speechmatics.com",
-    "role": "Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/b86553a3-45fe-4777-9608-f75e9a6672db?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ab86553a3-45fe-4777-9608-f75e9a6672db",
-    "location": "Belgrade, Serbia",
-    "locations": [
-      "Belgrade, Serbia"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "LLM and AI-first development workflows",
-      "Vercel"
-    ],
-    "posted": "2026-10-01T08:28:51.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
     ]
   }
 ]
