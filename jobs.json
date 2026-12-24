@@ -1,5 +1,64 @@
 [
   {
+    "dedupeKey": "job:bb4f00cd-beaf-4e9b-850f-8e2e87407d17",
+    "companyId": "company_7ca93203f861d33d61adac036629d089",
+    "company": "Cognition",
+    "companyDomain": "cognition.ai",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/bb4f00cd-beaf-4e9b-850f-8e2e87407d17?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Abb4f00cd-beaf-4e9b-850f-8e2e87407d17",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "go",
+      "LLMs",
+      "prompting",
+      "agent orchestration"
+    ],
+    "posted": "2026-12-22T02:04:48.227Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$26B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:fa9edbad-d8c7-4c4f-bb2a-c6e93d83f24d",
+    "companyId": "company_dce40a21252f1457bbd8496f616220f2",
+    "company": "Clay",
+    "companyDomain": "clay.com",
+    "role": "GTM Engineer - Systems and Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/fa9edbad-d8c7-4c4f-bb2a-c6e93d83f24d?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Afa9edbad-d8c7-4c4f-bb2a-c6e93d83f24d",
+    "location": "New York City, NY · San Francisco, CA",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Salesforce",
+      "observability",
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "SQL"
+    ],
+    "posted": "2026-12-21T14:06:40.766Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$5B valuation",
+      "Series C"
+    ]
+  },
+  {
     "dedupeKey": "job:0ca7cb8c-f47f-4872-9173-6a752cfaec07",
     "companyId": "company_42a8f1d1188c17e31fe4eb6100983cc5",
     "company": "Modal",
@@ -216,6 +275,76 @@
     ]
   },
   {
+    "dedupeKey": "job:d9b3ac6e-dfdf-4745-ae8c-abdafa9f5053",
+    "companyId": "company_7a0fbd7147b16205f4414ad6cc03e5b3",
+    "company": "Sigma",
+    "companyDomain": "sigmacomputing.com",
+    "role": "Lead GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/d9b3ac6e-dfdf-4745-ae8c-abdafa9f5053?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ad9b3ac6e-dfdf-4745-ae8c-abdafa9f5053",
+    "location": "New York City, NY · San Francisco, CA",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Snowflake",
+      "Salesforce",
+      "agentic workflows",
+      "dbt",
+      "observability",
+      "Databricks",
+      "Python",
+      "SQL",
+      "LLM",
+      "go"
+    ],
+    "posted": "2026-12-23T17:54:05.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3B valuation",
+      "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:2969c7e0-0e09-4d9d-89e7-2923e8115a22",
+    "companyId": "company_7a0fbd7147b16205f4414ad6cc03e5b3",
+    "company": "Sigma",
+    "companyDomain": "sigmacomputing.com",
+    "role": "Lead GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/2969c7e0-0e09-4d9d-89e7-2923e8115a22?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2969c7e0-0e09-4d9d-89e7-2923e8115a22",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Snowflake",
+      "Salesforce",
+      "agentic workflows",
+      "dbt",
+      "observability",
+      "Databricks",
+      "Python",
+      "SQL",
+      "LLM",
+      "go"
+    ],
+    "posted": "2026-12-23T17:54:03.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3B valuation",
+      "Series D"
+    ]
+  },
+  {
     "dedupeKey": "job:9ebfe735-14b8-4653-8141-cdeb10d83b0f",
     "companyId": "company_8449deaf698f084ef9e527b134e4765d",
     "company": "Vega",
@@ -279,10 +408,9 @@
     "companyDomain": "navan.com",
     "role": "Senior GTM Engineer",
     "applyUrl": "https://www.landed.jobs/jobs/841dec7e-61d0-4808-9991-aec43b902765?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A841dec7e-61d0-4808-9991-aec43b902765",
-    "location": "New York City, NY · Palo Alto, CA",
+    "location": "New York City, NY",
     "locations": [
-      "New York City, NY",
-      "Palo Alto, CA"
+      "New York City, NY"
     ],
     "remote": "",
     "region": "us",
@@ -351,6 +479,64 @@
     "companyTier": "B",
     "companyBadges": [
       "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:bc47fabc-f40f-4abf-986a-d3624ca2647a",
+    "companyId": "company_489514ed1d143cfceefd90fba1be5525",
+    "company": "Censys",
+    "companyDomain": "censys.com",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/bc47fabc-f40f-4abf-986a-d3624ca2647a?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Abc47fabc-f40f-4abf-986a-d3624ca2647a",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "go",
+      "AI agents",
+      "Salesforce",
+      "LLMs",
+      "HubSpot"
+    ],
+    "posted": "2026-12-22T19:17:41.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:6f57cf0c-d9dd-44c0-9ffd-c7f5691d0b12",
+    "companyId": "company_4c89371ea3b6431c38a1444c7be25596",
+    "company": "Nooks",
+    "companyDomain": "nooks.ai",
+    "role": "GTM Engineer, Customer Success",
+    "applyUrl": "https://www.landed.jobs/jobs/6f57cf0c-d9dd-44c0-9ffd-c7f5691d0b12?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A6f57cf0c-d9dd-44c0-9ffd-c7f5691d0b12",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "AI agents",
+      "Python",
+      "TypeScript",
+      "SQL",
+      "Snowflake",
+      "HubSpot",
+      "REST APIs"
+    ],
+    "posted": "2026-12-22T17:30:16.554Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series B"
     ]
   },
   {
@@ -1574,6 +1760,31 @@
     ]
   },
   {
+    "dedupeKey": "job:87aafb16-2976-4a60-8017-3d8dbda8be93",
+    "companyId": "company_8be1c7819c978dc3a4338983138af83a",
+    "company": "Lovable",
+    "companyDomain": "lovable.dev",
+    "role": "Marketing Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/87aafb16-2976-4a60-8017-3d8dbda8be93?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A87aafb16-2976-4a60-8017-3d8dbda8be93",
+    "location": "London, UK",
+    "locations": [
+      "London, UK"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "React"
+    ],
+    "posted": "2026-12-21T18:04:20.513Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp AI 50",
+      "$13.3B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:7e7fa72b-9b5e-4ce7-b67c-6927a439613b",
     "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
     "company": "Tailscale",
@@ -1718,11 +1929,40 @@
       "Python",
       "JavaScript"
     ],
-    "posted": "2026-12-20T21:22:21.000Z",
+    "posted": "2026-12-22T22:12:16.000Z",
     "companyTier": "B",
     "companyBadges": [
       "$3.7B valuation",
       "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:53e4b31f-8a8f-45c1-9ebb-a20880c48930",
+    "companyId": "company_5f3c7d118ab92784657b8dfc2c1d5a88",
+    "company": "Granola",
+    "companyDomain": "granola.so",
+    "role": "GTM Engineer (London)",
+    "applyUrl": "https://www.landed.jobs/jobs/53e4b31f-8a8f-45c1-9ebb-a20880c48930?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A53e4b31f-8a8f-45c1-9ebb-a20880c48930",
+    "location": "London, UK",
+    "locations": [
+      "London, UK"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "go",
+      "Salesforce",
+      "AWS",
+      "AI agents",
+      "TypeScript",
+      "SQL"
+    ],
+    "posted": "2026-12-22T15:54:14.235Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Series C"
     ]
   },
   {
@@ -2211,9 +2451,9 @@
     "companyDomain": "gorgias.com",
     "role": "GTM Engineer - Growth",
     "applyUrl": "https://www.landed.jobs/jobs/d8263b13-0786-449d-b469-2f9c703c8bb3?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ad8263b13-0786-449d-b469-2f9c703c8bb3",
-    "location": "Belgrade, Serbia",
+    "location": "Italy",
     "locations": [
-      "Belgrade, Serbia"
+      "Italy"
     ],
     "remote": "hybrid",
     "region": "world",
@@ -2275,30 +2515,6 @@
       "$710M valuation",
       "Series C"
     ]
-  },
-  {
-    "dedupeKey": "job:6e3493b6-e139-4b95-87d8-61f2fcdc77bd",
-    "companyId": "company_e8d1dbd03395e33d062490442f60f95e",
-    "company": "ComplyAdvantage",
-    "companyDomain": "complyadvantage.com",
-    "role": "Founding GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/6e3493b6-e139-4b95-87d8-61f2fcdc77bd?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A6e3493b6-e139-4b95-87d8-61f2fcdc77bd",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Claude",
-      "AI",
-      "automation"
-    ],
-    "posted": "2026-10-21T13:30:14.000Z",
-    "companyTier": "C",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:ede45e9a-618e-4c2f-9fcf-f3a6c4e10a8b",
@@ -2374,34 +2590,6 @@
       "APIs"
     ],
     "posted": "2026-10-07T21:49:07.382Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp AI 50",
-      "$13.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:2354ca3f-d8a5-4aa8-8414-6b14e747dda5",
-    "companyId": "company_8be1c7819c978dc3a4338983138af83a",
-    "company": "Lovable",
-    "companyDomain": "lovable.dev",
-    "role": "Marketing Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/2354ca3f-d8a5-4aa8-8414-6b14e747dda5?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2354ca3f-d8a5-4aa8-8414-6b14e747dda5",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "React",
-      "APIs",
-      "Meta Pixel",
-      "Google Ad Network APIs"
-    ],
-    "posted": "2026-10-02T17:26:54.119Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp AI 50",
