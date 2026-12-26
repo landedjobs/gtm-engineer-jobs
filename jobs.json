@@ -275,6 +275,35 @@
     ]
   },
   {
+    "dedupeKey": "job:9ebfe735-14b8-4653-8141-cdeb10d83b0f",
+    "companyId": "company_8449deaf698f084ef9e527b134e4765d",
+    "company": "Vega",
+    "companyDomain": "vega.io",
+    "role": "GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/9ebfe735-14b8-4653-8141-cdeb10d83b0f?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A9ebfe735-14b8-4653-8141-cdeb10d83b0f",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "go",
+      "marketing automation",
+      "Salesforce",
+      "HubSpot",
+      "large language models"
+    ],
+    "posted": "2026-12-24T06:37:32.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$700M valuation",
+      "Series B"
+    ]
+  },
+  {
     "dedupeKey": "job:d9b3ac6e-dfdf-4745-ae8c-abdafa9f5053",
     "companyId": "company_7a0fbd7147b16205f4414ad6cc03e5b3",
     "company": "Sigma",
@@ -345,32 +374,58 @@
     ]
   },
   {
-    "dedupeKey": "job:9ebfe735-14b8-4653-8141-cdeb10d83b0f",
-    "companyId": "company_8449deaf698f084ef9e527b134e4765d",
-    "company": "Vega",
-    "companyDomain": "vega.io",
+    "dedupeKey": "job:6be25bd8-362c-4ee3-b6af-c86f59adbbab",
+    "companyId": "company_4f814c75bf30a0cc63f884411481449c",
+    "company": "Notion",
+    "companyDomain": "notion.com",
+    "role": "GTM Engineer, Marketing Systems",
+    "applyUrl": "https://www.landed.jobs/jobs/6be25bd8-362c-4ee3-b6af-c86f59adbbab?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A6be25bd8-362c-4ee3-b6af-c86f59adbbab",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "SQL",
+      "agentic workflows",
+      "Salesforce",
+      "HubSpot",
+      "marketing automation"
+    ],
+    "posted": "2026-12-23T14:11:09.797Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$11B valuation",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:a4709641-7ec7-4af0-83c3-c3e0f6cc9c00",
+    "companyId": "company_9269ce0462b0518683d37ee03cfd4189",
+    "company": "SPS Commerce",
+    "companyDomain": "spscommerce.com",
     "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/9ebfe735-14b8-4653-8141-cdeb10d83b0f?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A9ebfe735-14b8-4653-8141-cdeb10d83b0f",
+    "applyUrl": "https://www.landed.jobs/jobs/a4709641-7ec7-4af0-83c3-c3e0f6cc9c00?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aa4709641-7ec7-4af0-83c3-c3e0f6cc9c00",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
     ],
     "remote": "remote",
     "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "",
+    "family": "software_engineering",
+    "level": "senior",
     "skills": [
-      "go",
-      "marketing automation",
-      "Salesforce",
-      "HubSpot",
-      "large language models"
+      "go"
     ],
-    "posted": "2026-12-18T22:01:16.000Z",
+    "posted": "2026-12-11T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "$700M valuation",
-      "Series B"
+      "$2.6B valuation",
+      "Public"
     ]
   },
   {
@@ -480,6 +535,56 @@
     "companyBadges": [
       "Public"
     ]
+  },
+  {
+    "dedupeKey": "job:4a9cb316-eb64-4b3d-91f9-4415c1639ff1",
+    "companyId": "company_1e53939f69e16a922c369e8ceeaf3f78",
+    "company": "OpenArt AI",
+    "companyDomain": "openart.ai",
+    "role": "Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/4a9cb316-eb64-4b3d-91f9-4415c1639ff1?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A4a9cb316-eb64-4b3d-91f9-4415c1639ff1",
+    "location": "San Carlos, CA",
+    "locations": [
+      "San Carlos, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-23T21:33:49.334Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:f15fac00-c598-4740-a7fc-351757adf7df",
+    "companyId": "company_3d925314e6a3eff47c5ce842dd622faa",
+    "company": "Granted",
+    "companyDomain": "grantedhealth.com",
+    "role": "Growth Engineer, Full-Stack",
+    "applyUrl": "https://www.landed.jobs/jobs/f15fac00-c598-4740-a7fc-351757adf7df?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Af15fac00-c598-4740-a7fc-351757adf7df",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "AI agents",
+      "TypeScript",
+      "React",
+      "GraphQL",
+      "React Native",
+      "Node",
+      "NextJS"
+    ],
+    "posted": "2026-12-23T12:00:31.795Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:bc47fabc-f40f-4abf-986a-d3624ca2647a",
@@ -901,31 +1006,6 @@
     ]
   },
   {
-    "dedupeKey": "job:a4709641-7ec7-4af0-83c3-c3e0f6cc9c00",
-    "companyId": "company_9269ce0462b0518683d37ee03cfd4189",
-    "company": "SPS Commerce",
-    "companyDomain": "spscommerce.com",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/a4709641-7ec7-4af0-83c3-c3e0f6cc9c00?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aa4709641-7ec7-4af0-83c3-c3e0f6cc9c00",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.6B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:84fea72e-b553-4efc-9e41-e2bfbcd34475",
     "companyId": "company_c2d798e446f32fab6c4ce023c2d8a941",
     "company": "Pragmatike",
@@ -1071,6 +1151,32 @@
     "companyBadges": [
       "$800M valuation",
       "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:f46b8c9d-e44a-4f84-9a21-4cf39ca0fdd1",
+    "companyId": "company_58366cc4157b5a98629a42ecfd535160",
+    "company": "ZoomInfo Technologies LLC",
+    "companyDomain": "zoominfo.com",
+    "role": "Senior GTM Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/f46b8c9d-e44a-4f84-9a21-4cf39ca0fdd1?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Af46b8c9d-e44a-4f84-9a21-4cf39ca0fdd1",
+    "location": "Waltham, MA",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Snowflake",
+      "Databricks"
+    ],
+    "posted": "2026-11-06T15:21:47.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$970M valuation",
+      "Public"
     ]
   },
   {
@@ -1884,29 +1990,6 @@
     ]
   },
   {
-    "dedupeKey": "job:d5c7d223-075d-40d8-bdd6-291841babf35",
-    "companyId": "company_7b1f9eb68f006c2eadfd756e36416305",
-    "company": "Voodoo",
-    "companyDomain": "voodoo.io",
-    "role": "AI Growth Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/d5c7d223-075d-40d8-bdd6-291841babf35?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ad5c7d223-075d-40d8-bdd6-291841babf35",
-    "location": "Paris, France",
-    "locations": [
-      "Paris, France"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-24T15:52:40.430Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Digital Media 50",
-      "$2.3B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:6df86876-b697-4fa1-9bf7-9fe95d091d07",
     "companyId": "company_0a8ab8260dd09483a3c8d681a37bfa78",
     "company": "Papaya Global",
@@ -1929,7 +2012,7 @@
       "Python",
       "JavaScript"
     ],
-    "posted": "2026-12-22T22:12:16.000Z",
+    "posted": "2026-12-24T17:15:09.000Z",
     "companyTier": "B",
     "companyBadges": [
       "$3.7B valuation",
@@ -1988,6 +2071,41 @@
     "companyTier": "B",
     "companyBadges": [
       "$2B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:2b6371dc-8d3e-4296-a85f-328aa1e2f284",
+    "companyId": "company_44569939d12e7ac7d3a14376dd8f29fb",
+    "company": "ixigo",
+    "companyDomain": "ixigo.com",
+    "role": "Growth Engineer (Full stack)",
+    "applyUrl": "https://www.landed.jobs/jobs/2b6371dc-8d3e-4296-a85f-328aa1e2f284?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A2b6371dc-8d3e-4296-a85f-328aa1e2f284",
+    "location": "Gurugram, India",
+    "locations": [
+      "Gurugram, India"
+    ],
+    "remote": "",
+    "region": "india",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "go",
+      "SEO",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "REST APIs",
+      "marketing automation",
+      "CI/CD",
+      "llms",
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-12-24T04:28:03.913Z",
+    "companyTier": "C",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -2226,6 +2344,29 @@
     "companyTier": "C",
     "companyBadges": [
       "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:d5c7d223-075d-40d8-bdd6-291841babf35",
+    "companyId": "company_7b1f9eb68f006c2eadfd756e36416305",
+    "company": "Voodoo",
+    "companyDomain": "voodoo.io",
+    "role": "AI Growth Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/d5c7d223-075d-40d8-bdd6-291841babf35?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Ad5c7d223-075d-40d8-bdd6-291841babf35",
+    "location": "Paris, France",
+    "locations": [
+      "Paris, France"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-11-24T15:52:40.430Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Digital Media 50",
+      "$2.3B valuation"
     ]
   },
   {
@@ -2514,31 +2655,6 @@
     "companyBadges": [
       "$710M valuation",
       "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:ede45e9a-618e-4c2f-9fcf-f3a6c4e10a8b",
-    "companyId": "company_d340341324e8c8c1440d1e11cd22d93b",
-    "company": "Plotline",
-    "companyDomain": "plotline.so",
-    "role": "GTM Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/ede45e9a-618e-4c2f-9fcf-f3a6c4e10a8b?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3Aede45e9a-618e-4c2f-9fcf-f3a6c4e10a8b",
-    "location": "Bengaluru, India",
-    "locations": [
-      "Bengaluru, India"
-    ],
-    "remote": "hybrid",
-    "region": "india",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "sequencing and data enrichment tools",
-      "AI or LLM-based sales workflows"
-    ],
-    "posted": "2026-10-21T06:10:06.478Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
     ]
   },
   {
