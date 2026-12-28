@@ -296,7 +296,7 @@
       "HubSpot",
       "large language models"
     ],
-    "posted": "2026-12-24T06:37:32.000Z",
+    "posted": "2026-12-25T15:40:35.000Z",
     "companyTier": "B",
     "companyBadges": [
       "$700M valuation",
@@ -2012,7 +2012,7 @@
       "Python",
       "JavaScript"
     ],
-    "posted": "2026-12-24T17:15:09.000Z",
+    "posted": "2026-12-26T19:26:41.000Z",
     "companyTier": "B",
     "companyBadges": [
       "$3.7B valuation",
@@ -2271,31 +2271,6 @@
     "companyTier": "C",
     "companyBadges": [
       "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:9e63279d-401b-42a4-bd1d-540c4708e5df",
-    "companyId": "company_fdefeca6cb1e72025b0f1797e65b6009",
-    "company": "SigNoz",
-    "companyDomain": "signoz.io",
-    "role": "Growth Engineer, Open Source",
-    "applyUrl": "https://www.landed.jobs/jobs/9e63279d-401b-42a4-bd1d-540c4708e5df?utm_source=github&utm_medium=referral&utm_campaign=github-gtm-engineer-jobs&utm_content=job%3A9e63279d-401b-42a4-bd1d-540c4708e5df",
-    "location": "🌐 Remote (India)",
-    "locations": [
-      "India"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "observability"
-    ],
-    "posted": "2026-11-28T02:02:45.848Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "YC W21",
-      "Seed"
     ]
   },
   {
